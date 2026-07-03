@@ -1,0 +1,1001 @@
+Product_ID,Product_Name,Supplier_ID,Supplier_Name,Country_of_Origin,Production_Date,Expiry_Date,Temperature,Transportation_Mode,Quality_Score,Contamination_Risk,Recall_Status,Regulatory_Compliance,Inspection_Result,Shelf_Life_Days,Storage_Risk
+PROD0001,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-03-12,2026-03-19,-1.6,Refrigerated Truck,89.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0002,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-03-01,2026-03-08,-1.2,Insulated Railcar,80.5,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0003,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-04-19,2026-05-03,3.9,Ocean Cargo Container,77.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0004,Extra Virgin Olive Oil,SUP010,Mediterranean Olive Co,Greece,2026-03-09,2027-03-09,20.4,Insulated Railcar,77.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0005,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-05-28,2026-06-03,0.6,Ocean Cargo Container,99.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0006,Fresh Salmon Fillet,SUP007,LatAm Citrus Group,Brazil,2026-03-13,2026-03-20,-1.3,Ocean Cargo Container,80.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0007,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-02-13,2026-02-20,-0.2,Ocean Cargo Container,99.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0008,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-03-25,2026-03-30,1.1,Refrigerated Truck,95.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0009,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-05-26,2026-06-02,0.6,Insulated Railcar,97.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0010,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-02-05,2026-02-26,6.3,Insulated Railcar,97.4,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0011,Frozen Beef Patties,SUP003,Andes Agri Corp,Chile,2026-05-11,2026-11-07,-18.6,Air Freight,90.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0012,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-01-17,2028-01-17,22.0,Ocean Cargo Container,99.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0013,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-05-18,2026-06-01,2.0,Ocean Cargo Container,85.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0014,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-02-15,2026-05-16,5.1,Air Freight,78.8,Medium,No Recall,Compliant,Pass,90,Medium Risk
+PROD0015,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-01-29,2027-01-29,17.0,Ocean Cargo Container,81.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0016,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-01-22,2026-01-28,1.9,Air Freight,78.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0017,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-05-16,2026-06-06,6.1,Air Freight,92.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0018,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-05-13,2027-05-13,15.6,Refrigerated Truck,89.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0019,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-01-19,2026-07-18,-21.7,Refrigerated Truck,96.5,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0020,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-05-05,2026-11-01,-18.3,Insulated Railcar,81.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0021,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-01-25,2028-01-25,21.4,Insulated Railcar,96.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0022,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-04-14,2026-04-21,-1.6,Air Freight,79.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0023,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-04-29,2026-05-20,7.2,Refrigerated Truck,76.3,Medium,No Recall,Compliant,Pass,21,Medium Risk
+PROD0024,Frozen Beef Patties,SUP003,Andes Agri Corp,Chile,2026-04-15,2026-10-12,-20.4,Refrigerated Truck,79.1,Medium,Active,Non-Compliant,Fail,180,Low Risk
+PROD0025,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-04-19,2027-04-19,16.7,Insulated Railcar,78.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0026,Organic Milk 1L,SUP010,Mediterranean Olive Co,Greece,2026-05-19,2026-06-02,1.2,Insulated Railcar,87.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0027,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-05-11,2026-06-01,8.0,Air Freight,85.1,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0028,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-05-29,2026-06-04,-0.3,Ocean Cargo Container,98.4,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0029,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-03-09,2027-03-09,18.0,Ocean Cargo Container,98.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0030,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-05-25,2026-06-08,1.6,Ocean Cargo Container,78.3,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0031,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-03-14,2026-09-10,-19.2,Refrigerated Truck,91.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0032,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-03-09,2026-03-16,0.2,Ocean Cargo Container,82.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0033,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-03-09,2027-03-09,24.1,Refrigerated Truck,77.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0034,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-03-27,2026-04-10,1.8,Insulated Railcar,88.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0035,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-01-20,2026-02-03,1.4,Refrigerated Truck,95.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0036,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-02-02,2026-02-23,12.5,Refrigerated Truck,71.5,Medium,No Recall,Compliant,Pass,21,High Risk
+PROD0037,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-04-15,2027-04-15,24.3,Air Freight,96.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0038,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-01-07,2026-01-28,8.9,Insulated Railcar,95.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0039,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-02-10,2026-08-09,-18.5,Insulated Railcar,80.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0040,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-03-20,2027-03-20,13.3,Air Freight,85.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0041,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-03-31,2026-04-07,1.9,Ocean Cargo Container,98.5,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0042,Cheddar Cheese Blocks,SUP003,Andes Agri Corp,Chile,2026-05-29,2026-08-27,2.5,Insulated Railcar,83.6,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0043,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-05-11,2028-05-10,17.9,Refrigerated Truck,92.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0044,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-04-04,2026-04-09,2.8,Ocean Cargo Container,91.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0045,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-03-21,2026-06-19,5.5,Air Freight,79.8,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0046,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-05-26,2026-06-16,5.0,Ocean Cargo Container,80.3,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0047,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-04-30,2026-05-06,0.0,Air Freight,91.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0048,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-01-24,2026-01-30,0.7,Air Freight,95.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0049,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-05-02,2026-05-16,2.4,Air Freight,93.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0050,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-02-07,2028-02-07,13.3,Refrigerated Truck,67.2,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0051,Fresh Strawberries,SUP008,AfriCocoa Co,Ghana,2026-01-13,2026-01-18,0.8,Air Freight,95.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0052,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-03-23,2026-03-28,2.0,Insulated Railcar,95.8,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0053,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-04-26,2026-05-17,8.2,Insulated Railcar,90.7,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0054,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-03-02,2026-03-09,0.2,Air Freight,78.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0055,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-04-17,2026-10-14,-20.3,Air Freight,95.8,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0056,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-05-28,2026-06-03,-4.9,Insulated Railcar,69.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0057,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-02-26,2026-03-03,1.7,Insulated Railcar,83.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0058,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-04-30,2028-04-29,23.0,Insulated Railcar,89.8,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0059,Fresh Salmon Fillet,SUP007,LatAm Citrus Group,Brazil,2026-02-04,2026-02-11,-1.0,Ocean Cargo Container,80.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0060,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-04-18,2028-04-17,15.3,Refrigerated Truck,100.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0061,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-01-08,2026-01-15,-1.9,Air Freight,81.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0062,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-02-25,2026-03-04,-0.5,Refrigerated Truck,94.4,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0063,Cheddar Cheese Blocks,SUP002,EuroDairy Ltd,Netherlands,2026-05-29,2026-08-27,9.2,Insulated Railcar,53.9,High,No Recall,Non-Compliant,Fail,90,High Risk
+PROD0064,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-03-19,2026-09-15,-21.5,Refrigerated Truck,83.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0065,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-05-10,2027-05-10,12.3,Insulated Railcar,43.7,Medium,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0066,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-05-14,2028-05-13,27.1,Insulated Railcar,86.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0067,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-03-24,2026-03-30,-1.7,Insulated Railcar,81.1,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0068,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-03-28,2026-04-03,6.4,Air Freight,57.1,Medium,Active,Non-Compliant,Fail,6,Medium Risk
+PROD0069,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-05-23,2026-05-29,6.8,Refrigerated Truck,48.4,Medium,No Recall,Non-Compliant,Fail,6,Medium Risk
+PROD0070,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-05-06,2026-11-02,-25.1,Insulated Railcar,64.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0071,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-05-22,2027-05-22,22.5,Ocean Cargo Container,83.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0072,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-03-01,2026-05-30,2.6,Air Freight,79.8,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0073,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-03-14,2026-03-20,-0.8,Ocean Cargo Container,79.5,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0074,Organic Milk 1L,SUP009,Mekong Rice Exporters,Vietnam,2026-03-16,2026-03-30,3.6,Insulated Railcar,77.6,Medium,No Recall,Non-Compliant,Fail,14,Low Risk
+PROD0075,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-02-17,2027-02-17,17.2,Refrigerated Truck,95.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0076,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-01-14,2026-01-21,1.8,Refrigerated Truck,99.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0077,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-02-27,2028-02-27,28.6,Ocean Cargo Container,96.5,Low,Active,Non-Compliant,Pass,730,High Risk
+PROD0078,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-01-26,2026-02-01,-1.2,Refrigerated Truck,78.9,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0079,Jasmine Rice 5kg,SUP008,AfriCocoa Co,Ghana,2026-05-01,2028-04-30,25.6,Insulated Railcar,76.8,Medium,No Recall,Non-Compliant,Fail,730,High Risk
+PROD0080,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-04-19,2026-04-25,-1.4,Ocean Cargo Container,95.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0081,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-05-26,2026-06-16,7.3,Ocean Cargo Container,92.5,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0082,Fresh Strawberries,SUP009,Mekong Rice Exporters,Vietnam,2026-05-07,2026-05-12,2.7,Ocean Cargo Container,90.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0083,Frozen Beef Patties,SUP010,Mediterranean Olive Co,Greece,2026-05-31,2026-11-27,-19.3,Ocean Cargo Container,89.4,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0084,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-05-13,2026-06-03,5.9,Insulated Railcar,90.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0085,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-03-31,2026-04-07,-1.6,Air Freight,83.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0086,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-05-21,2026-08-19,8.4,Ocean Cargo Container,51.3,Medium,No Recall,Compliant,Pass,90,High Risk
+PROD0087,Fresh Strawberries,SUP008,AfriCocoa Co,Ghana,2026-04-16,2026-04-21,2.1,Insulated Railcar,90.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0088,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-05-21,2026-11-17,-18.5,Insulated Railcar,78.0,Medium,No Recall,Compliant,Pass,180,Low Risk
+PROD0089,Organic Milk 1L,SUP009,Mekong Rice Exporters,Vietnam,2026-04-15,2026-04-29,3.7,Insulated Railcar,98.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0090,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-03-16,2026-04-06,9.2,Insulated Railcar,81.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0091,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-05-11,2028-05-10,16.0,Insulated Railcar,83.5,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0092,Cheddar Cheese Blocks,SUP001,Global Fresh Farms,USA,2026-03-14,2026-06-12,4.9,Insulated Railcar,96.6,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0093,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-03-27,2027-03-27,14.7,Ocean Cargo Container,96.7,Low,Active,Non-Compliant,Pass,365,High Risk
+PROD0094,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-04-16,2028-04-15,34.0,Insulated Railcar,53.5,High,No Recall,Non-Compliant,Fail,730,High Risk
+PROD0095,Premium Avocados,SUP009,Mekong Rice Exporters,Vietnam,2026-03-26,2026-04-16,7.2,Insulated Railcar,75.4,Medium,No Recall,Non-Compliant,Fail,21,Medium Risk
+PROD0096,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-05-01,2026-05-22,8.1,Insulated Railcar,91.2,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0097,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-03-23,2026-03-28,1.7,Refrigerated Truck,90.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0098,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-01-24,2026-04-24,5.2,Refrigerated Truck,86.1,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0099,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-03-25,2026-04-08,2.1,Air Freight,81.1,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0100,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-02-14,2026-03-07,8.1,Air Freight,87.4,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0101,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-03-07,2026-09-03,-18.4,Insulated Railcar,97.5,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0102,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-04-24,2026-05-15,6.5,Insulated Railcar,92.3,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0103,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-04-09,2026-07-08,3.9,Ocean Cargo Container,89.4,Low,Active,Non-Compliant,Pass,90,Low Risk
+PROD0104,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-01-03,2028-01-03,26.2,Refrigerated Truck,97.8,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0105,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-04-01,2026-06-30,3.3,Air Freight,90.7,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0106,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-04-23,2026-05-07,6.5,Air Freight,43.2,Medium,No Recall,Non-Compliant,Fail,14,Medium Risk
+PROD0107,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-02-03,2026-02-24,6.8,Ocean Cargo Container,95.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0108,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-03-28,2027-03-28,12.5,Air Freight,96.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0109,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-04-04,2028-04-03,19.0,Refrigerated Truck,86.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0110,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-04-08,2026-07-07,2.5,Air Freight,86.8,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0111,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-02-26,2026-03-03,1.7,Ocean Cargo Container,91.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0112,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-03-19,2026-04-02,1.7,Air Freight,84.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0113,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-05-31,2026-06-05,1.5,Refrigerated Truck,95.8,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0114,Cheddar Cheese Blocks,SUP001,Global Fresh Farms,USA,2026-04-05,2026-07-04,3.2,Ocean Cargo Container,77.5,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0115,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-04-12,2027-04-12,24.5,Insulated Railcar,77.3,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0116,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-02-02,2027-02-02,23.3,Air Freight,89.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0117,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-02-07,2026-08-06,-20.9,Air Freight,99.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0118,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-01-07,2026-01-28,8.9,Ocean Cargo Container,75.4,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0119,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-01-30,2028-01-30,26.7,Refrigerated Truck,86.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0120,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-05-14,2026-05-20,-1.9,Insulated Railcar,96.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0121,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-04-24,2026-05-01,0.4,Refrigerated Truck,78.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0122,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-03-17,2026-03-23,-1.6,Refrigerated Truck,96.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0123,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-04-21,2026-04-26,1.3,Insulated Railcar,85.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0124,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-03-22,2027-03-22,16.5,Insulated Railcar,76.7,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0125,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-05-23,2027-05-23,20.6,Refrigerated Truck,85.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0126,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-03-15,2028-03-14,23.7,Air Freight,78.9,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0127,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-05-23,2026-05-30,0.3,Insulated Railcar,96.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0128,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-05-23,2026-05-29,6.7,Ocean Cargo Container,41.0,Medium,No Recall,Non-Compliant,Fail,6,Medium Risk
+PROD0129,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-02-16,2027-02-16,19.0,Air Freight,93.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0130,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-02-25,2026-03-04,-1.4,Ocean Cargo Container,93.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0131,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-01-22,2026-01-28,1.0,Refrigerated Truck,91.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0132,Jasmine Rice 5kg,SUP008,AfriCocoa Co,Ghana,2026-04-24,2028-04-23,22.7,Ocean Cargo Container,85.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0133,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-05-15,2026-05-21,-0.4,Refrigerated Truck,75.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0134,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-03-16,2026-04-06,3.2,Air Freight,44.5,High,No Recall,Compliant,Pass,21,Low Risk
+PROD0135,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-04-12,2027-04-12,15.2,Refrigerated Truck,96.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0136,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-04-17,2026-04-23,1.9,Air Freight,95.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0137,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-04-22,2027-04-22,20.9,Refrigerated Truck,84.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0138,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-03-27,2027-03-27,21.3,Air Freight,97.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0139,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-01-27,2026-02-17,8.0,Refrigerated Truck,79.4,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0140,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-04-25,2026-05-01,0.6,Ocean Cargo Container,96.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0141,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-01-18,2026-02-08,9.0,Refrigerated Truck,83.8,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0142,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-01-10,2027-01-10,12.5,Refrigerated Truck,90.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0143,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-05-22,2027-05-22,12.2,Air Freight,83.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0144,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-04-26,2026-05-17,6.7,Refrigerated Truck,87.6,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0145,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-04-23,2026-10-20,-20.5,Ocean Cargo Container,84.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0146,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-03-27,2026-04-02,0.7,Ocean Cargo Container,81.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0147,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-03-27,2026-04-02,1.7,Ocean Cargo Container,99.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0148,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-01-22,2028-01-22,26.9,Air Freight,91.8,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0149,Fresh Strawberries,SUP002,EuroDairy Ltd,Netherlands,2026-04-19,2026-04-24,-2.6,Air Freight,52.0,Medium,No Recall,Compliant,Pass,5,Low Risk
+PROD0150,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-01-20,2026-02-10,7.5,Refrigerated Truck,91.5,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0151,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-04-07,2026-04-13,0.8,Air Freight,93.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0152,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-04-24,2027-04-24,22.8,Air Freight,88.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0153,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-04-05,2027-04-05,14.6,Ocean Cargo Container,94.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0154,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-02-21,2028-02-21,18.8,Insulated Railcar,96.9,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0155,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-02-01,2026-02-08,-0.9,Air Freight,95.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0156,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-03-31,2026-09-27,-20.4,Ocean Cargo Container,80.9,Low,Active,Non-Compliant,Pass,180,Low Risk
+PROD0157,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-01-26,2026-02-09,3.4,Air Freight,76.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0158,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-04-25,2026-05-16,5.1,Air Freight,95.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0159,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-04-19,2026-04-25,-0.8,Refrigerated Truck,81.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0160,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-01-17,2026-01-23,0.4,Refrigerated Truck,90.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0161,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-04-20,2026-05-11,12.4,Insulated Railcar,46.6,High,No Recall,Compliant,Pass,21,High Risk
+PROD0162,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-05-20,2026-05-27,0.2,Insulated Railcar,96.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0163,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-03-06,2028-03-05,16.0,Air Freight,93.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0164,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-02-04,2026-02-10,5.2,Air Freight,69.1,Low,No Recall,Non-Compliant,Pass,6,Medium Risk
+PROD0165,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-01-17,2026-02-07,5.2,Air Freight,76.1,Medium,No Recall,Compliant,Pass,21,Medium Risk
+PROD0166,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-04-12,2026-07-11,3.3,Air Freight,82.2,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0167,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-03-11,2026-03-25,3.7,Insulated Railcar,97.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0168,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-05-08,2026-05-29,6.3,Refrigerated Truck,93.2,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0169,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-05-20,2026-05-26,-0.7,Ocean Cargo Container,82.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0170,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-04-24,2028-04-23,28.1,Ocean Cargo Container,90.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0171,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-04-14,2026-04-28,3.0,Refrigerated Truck,78.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0172,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-04-04,2026-04-11,-1.9,Air Freight,92.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0173,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-01-20,2027-01-20,19.0,Ocean Cargo Container,81.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0174,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-05-13,2026-06-03,6.3,Ocean Cargo Container,92.6,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0175,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-05-06,2026-05-12,-1.7,Air Freight,97.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0176,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-03-30,2026-04-06,-0.8,Ocean Cargo Container,96.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0177,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-05-11,2026-06-01,9.0,Air Freight,94.8,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0178,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-04-05,2026-04-10,0.8,Refrigerated Truck,76.6,Low,No Recall,Non-Compliant,Pass,5,Low Risk
+PROD0179,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-04-15,2026-04-20,2.9,Refrigerated Truck,86.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0180,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-05-22,2027-05-22,24.7,Insulated Railcar,87.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0181,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-02-09,2026-02-16,1.7,Air Freight,83.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0182,Cheddar Cheese Blocks,SUP002,EuroDairy Ltd,Netherlands,2026-03-06,2026-06-04,3.4,Ocean Cargo Container,90.4,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0183,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-05-29,2026-06-19,8.6,Ocean Cargo Container,96.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0184,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-01-12,2026-01-26,1.8,Air Freight,94.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0185,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-05-20,2026-06-03,2.4,Insulated Railcar,82.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0186,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-04-23,2026-05-07,2.0,Air Freight,82.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0187,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-02-03,2027-02-03,16.1,Air Freight,86.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0188,Frozen Beef Patties,SUP003,Andes Agri Corp,Chile,2026-01-25,2026-07-24,-18.5,Insulated Railcar,81.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0189,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-05-28,2026-06-18,5.8,Insulated Railcar,87.5,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0190,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-04-11,2026-04-25,1.6,Ocean Cargo Container,76.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0191,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-05-18,2027-05-18,19.4,Air Freight,70.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0192,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-04-13,2027-04-13,18.6,Ocean Cargo Container,76.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0193,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-01-31,2026-05-01,3.9,Ocean Cargo Container,88.9,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0194,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-05-11,2026-06-01,5.2,Ocean Cargo Container,95.1,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0195,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-05-12,2026-06-02,6.6,Insulated Railcar,99.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0196,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-03-28,2026-06-26,4.4,Ocean Cargo Container,86.9,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0197,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-04-17,2027-04-17,22.3,Refrigerated Truck,89.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0198,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-02-28,2026-03-06,-1.3,Insulated Railcar,78.7,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0199,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-01-05,2026-01-12,-0.3,Air Freight,85.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0200,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-02-05,2027-02-05,18.0,Insulated Railcar,88.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0201,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-05-17,2026-06-07,8.9,Ocean Cargo Container,90.3,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0202,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-05-23,2026-11-19,-18.1,Ocean Cargo Container,92.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0203,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-05-03,2027-05-03,16.8,Ocean Cargo Container,82.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0204,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-04-12,2026-04-17,2.5,Ocean Cargo Container,76.1,Medium,No Recall,Non-Compliant,Fail,5,Low Risk
+PROD0205,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-02-24,2026-05-25,6.7,Ocean Cargo Container,78.4,Medium,No Recall,Compliant,Pass,90,Medium Risk
+PROD0206,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-03-01,2026-03-06,2.3,Refrigerated Truck,92.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0207,Fresh Strawberries,SUP003,Andes Agri Corp,Chile,2026-04-15,2026-04-20,1.7,Air Freight,93.9,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0208,Cheddar Cheese Blocks,SUP001,Global Fresh Farms,USA,2026-01-23,2026-04-23,5.7,Refrigerated Truck,97.8,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0209,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-04-12,2026-05-03,8.7,Ocean Cargo Container,96.9,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0210,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-01-28,2026-02-03,-0.2,Insulated Railcar,97.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0211,Fresh Strawberries,SUP008,AfriCocoa Co,Ghana,2026-03-11,2026-03-16,0.9,Insulated Railcar,91.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0212,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-03-17,2026-03-31,1.5,Insulated Railcar,95.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0213,Fresh Salmon Fillet,SUP007,LatAm Citrus Group,Brazil,2026-01-25,2026-02-01,-0.7,Air Freight,75.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0214,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-03-19,2026-06-17,3.3,Ocean Cargo Container,92.3,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0215,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-03-20,2026-03-27,1.7,Ocean Cargo Container,92.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0216,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-02-26,2026-05-27,2.8,Ocean Cargo Container,85.4,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0217,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-02-25,2027-02-25,15.6,Refrigerated Truck,88.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0218,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-05-25,2027-05-25,24.0,Air Freight,89.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0219,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-04-24,2027-04-24,20.8,Refrigerated Truck,97.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0220,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-02-03,2026-02-17,1.2,Insulated Railcar,91.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0221,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-03-07,2026-03-21,2.7,Refrigerated Truck,85.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0222,Fresh Strawberries,SUP001,Global Fresh Farms,USA,2026-01-18,2026-01-23,1.2,Air Freight,94.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0223,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-04-08,2028-04-07,20.7,Refrigerated Truck,92.1,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0224,Fresh Strawberries,SUP003,Andes Agri Corp,Chile,2026-03-31,2026-04-05,1.5,Air Freight,93.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0225,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-03-18,2026-04-01,2.3,Insulated Railcar,95.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0226,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-03-12,2027-03-12,22.7,Refrigerated Truck,95.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0227,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-02-22,2026-03-08,2.3,Refrigerated Truck,81.1,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0228,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-05-19,2027-05-19,12.3,Ocean Cargo Container,80.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0229,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-05-28,2026-06-03,-0.7,Ocean Cargo Container,96.9,Low,No Recall,Non-Compliant,Pass,6,Low Risk
+PROD0230,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-03-12,2028-03-11,28.2,Air Freight,90.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0231,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-03-30,2027-03-30,16.7,Ocean Cargo Container,92.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0232,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-02-17,2026-05-18,6.2,Ocean Cargo Container,96.4,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0233,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-05-24,2027-05-24,15.2,Insulated Railcar,81.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0234,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-04-05,2026-04-12,-1.2,Ocean Cargo Container,84.4,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0235,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-02-18,2026-03-04,3.0,Air Freight,87.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0236,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-01-04,2027-01-04,22.4,Insulated Railcar,97.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0237,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-03-03,2026-08-30,-20.5,Ocean Cargo Container,82.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0238,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-01-26,2027-01-26,16.6,Ocean Cargo Container,97.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0239,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-05-25,2028-05-24,15.2,Insulated Railcar,82.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0240,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-05-26,2026-11-22,-19.4,Ocean Cargo Container,81.4,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0241,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-02-13,2027-02-13,12.8,Insulated Railcar,79.6,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0242,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-01-02,2026-01-09,-1.1,Air Freight,75.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0243,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-05-04,2026-05-10,-4.4,Insulated Railcar,40.4,Medium,Active,Non-Compliant,Fail,6,Low Risk
+PROD0244,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-01-28,2028-01-28,18.6,Ocean Cargo Container,95.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0245,Jasmine Rice 5kg,SUP002,EuroDairy Ltd,Netherlands,2026-04-06,2028-04-05,18.6,Air Freight,82.5,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0246,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-01-24,2026-01-31,-0.1,Refrigerated Truck,92.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0247,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-05-25,2028-05-24,28.4,Refrigerated Truck,80.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0248,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-03-11,2026-03-17,3.3,Ocean Cargo Container,71.5,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0249,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-02-23,2027-02-23,22.1,Insulated Railcar,98.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0250,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-05-26,2026-06-01,1.6,Ocean Cargo Container,84.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0251,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-03-30,2026-04-06,1.4,Ocean Cargo Container,90.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0252,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-03-25,2026-03-31,4.1,Insulated Railcar,57.2,Medium,No Recall,Non-Compliant,Fail,6,Medium Risk
+PROD0253,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-01-22,2026-01-28,-1.0,Refrigerated Truck,77.1,Medium,No Recall,Non-Compliant,Fail,6,Low Risk
+PROD0254,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-03-23,2026-04-13,9.7,Insulated Railcar,84.0,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0255,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-02-17,2026-03-10,7.6,Refrigerated Truck,75.7,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0256,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-03-25,2026-03-31,-4.8,Refrigerated Truck,65.4,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0257,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-03-10,2026-03-31,5.3,Insulated Railcar,81.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0258,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-03-06,2026-03-13,0.0,Air Freight,86.4,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0259,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-03-27,2026-04-10,3.6,Insulated Railcar,83.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0260,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-03-18,2026-03-24,-1.2,Ocean Cargo Container,79.4,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0261,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-05-28,2026-08-26,3.4,Insulated Railcar,84.1,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0262,Frozen Beef Patties,SUP010,Mediterranean Olive Co,Greece,2026-05-20,2026-11-16,-21.9,Insulated Railcar,98.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0263,Cheddar Cheese Blocks,SUP002,EuroDairy Ltd,Netherlands,2026-04-15,2026-07-14,3.5,Ocean Cargo Container,91.5,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0264,Jasmine Rice 5kg,SUP002,EuroDairy Ltd,Netherlands,2026-04-25,2028-04-24,21.0,Insulated Railcar,88.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0265,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-01-22,2027-01-22,21.6,Air Freight,91.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0266,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-04-21,2028-04-20,18.3,Air Freight,86.1,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0267,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-02-08,2026-02-14,-1.6,Insulated Railcar,98.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0268,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-03-21,2026-04-11,7.6,Ocean Cargo Container,86.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0269,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-01-18,2027-01-18,12.7,Ocean Cargo Container,91.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0270,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-05-13,2026-06-03,7.8,Insulated Railcar,80.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0271,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-04-21,2026-05-12,9.4,Insulated Railcar,89.8,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0272,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-03-13,2026-09-09,-21.7,Refrigerated Truck,95.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0273,Extra Virgin Olive Oil,SUP006,Nordic Meat Packers,Denmark,2026-02-20,2027-02-20,23.6,Ocean Cargo Container,89.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0274,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-03-31,2026-04-06,-1.3,Ocean Cargo Container,98.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0275,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-01-31,2026-02-21,6.9,Air Freight,87.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0276,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-04-09,2026-04-30,7.7,Air Freight,88.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0277,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-03-22,2026-04-12,9.3,Refrigerated Truck,87.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0278,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-05-10,2028-05-09,22.4,Insulated Railcar,87.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0279,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-03-16,2026-03-30,5.9,Ocean Cargo Container,45.9,Medium,No Recall,Non-Compliant,Fail,14,Medium Risk
+PROD0280,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-01-30,2026-02-06,2.0,Refrigerated Truck,94.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0281,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-01-27,2026-07-26,-21.0,Refrigerated Truck,86.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0282,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-01-31,2026-02-07,1.2,Ocean Cargo Container,96.5,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0283,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-02-05,2028-02-05,27.1,Ocean Cargo Container,88.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0284,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-03-16,2026-04-06,9.3,Refrigerated Truck,78.4,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0285,Cheddar Cheese Blocks,SUP003,Andes Agri Corp,Chile,2026-02-03,2026-05-04,6.1,Insulated Railcar,87.2,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0286,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-04-07,2026-07-06,6.4,Refrigerated Truck,85.1,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0287,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-05-05,2027-05-05,13.3,Refrigerated Truck,65.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0288,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-05-17,2027-05-17,23.2,Insulated Railcar,81.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0289,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-05-28,2027-05-28,22.9,Refrigerated Truck,76.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0290,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-04-27,2026-05-18,14.8,Air Freight,74.8,Medium,Active,Non-Compliant,Fail,21,High Risk
+PROD0291,Cheddar Cheese Blocks,SUP002,EuroDairy Ltd,Netherlands,2026-04-03,2026-07-02,6.5,Air Freight,76.3,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0292,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-01-24,2026-07-23,-24.6,Air Freight,60.8,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0293,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-04-19,2027-04-19,17.3,Refrigerated Truck,93.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0294,Extra Virgin Olive Oil,SUP006,Nordic Meat Packers,Denmark,2026-03-18,2027-03-18,22.5,Air Freight,91.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0295,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-05-25,2026-06-01,5.6,Insulated Railcar,52.3,High,No Recall,Compliant,Pass,7,Medium Risk
+PROD0296,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-04-24,2028-04-23,16.5,Refrigerated Truck,89.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0297,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-02-05,2028-02-05,18.7,Ocean Cargo Container,94.5,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0298,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-05-13,2026-08-11,4.0,Refrigerated Truck,94.6,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0299,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-04-09,2026-10-06,-19.6,Refrigerated Truck,99.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0300,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-05-26,2026-06-16,5.9,Insulated Railcar,98.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0301,Organic Milk 1L,SUP010,Mediterranean Olive Co,Greece,2026-01-18,2026-02-01,5.9,Refrigerated Truck,73.2,Low,No Recall,Compliant,Pass,14,Medium Risk
+PROD0302,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-04-19,2026-04-24,1.8,Air Freight,81.9,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0303,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-02-09,2026-02-14,2.1,Refrigerated Truck,82.8,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0304,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-03-04,2026-08-31,-20.2,Refrigerated Truck,82.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0305,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-01-04,2026-01-25,5.8,Ocean Cargo Container,88.1,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0306,Cheddar Cheese Blocks,SUP003,Andes Agri Corp,Chile,2026-04-06,2026-07-05,3.3,Refrigerated Truck,94.3,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0307,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-05-15,2028-05-14,23.6,Refrigerated Truck,87.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0308,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-05-26,2026-06-09,3.3,Refrigerated Truck,80.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0309,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-03-04,2026-03-18,6.5,Air Freight,46.3,High,No Recall,Compliant,Pass,14,Medium Risk
+PROD0310,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-03-24,2028-03-23,19.8,Refrigerated Truck,89.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0311,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-02-27,2026-03-13,3.9,Refrigerated Truck,96.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0312,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-01-23,2026-04-23,-1.4,Ocean Cargo Container,65.9,Medium,Active,Non-Compliant,Fail,90,Low Risk
+PROD0313,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-05-20,2027-05-20,12.0,Insulated Railcar,75.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0314,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-01-01,2026-01-15,3.2,Ocean Cargo Container,77.6,Medium,No Recall,Non-Compliant,Fail,14,Low Risk
+PROD0315,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-03-13,2026-03-27,3.7,Insulated Railcar,92.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0316,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-01-25,2026-02-01,-0.4,Refrigerated Truck,85.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0317,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-03-08,2026-09-04,-20.4,Ocean Cargo Container,83.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0318,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-02-04,2026-02-11,-1.4,Air Freight,86.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0319,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-04-02,2026-04-09,-0.8,Ocean Cargo Container,96.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0320,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-01-11,2026-04-11,2.7,Air Freight,99.2,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0321,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-03-08,2026-03-22,3.9,Insulated Railcar,88.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0322,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-01-27,2026-02-03,-2.0,Air Freight,78.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0323,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-05-31,2026-06-07,-1.9,Refrigerated Truck,79.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0324,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-02-01,2026-02-08,4.8,Air Freight,72.3,Low,No Recall,Compliant,Pass,7,Medium Risk
+PROD0325,Jasmine Rice 5kg,SUP008,AfriCocoa Co,Ghana,2026-01-08,2028-01-08,20.3,Air Freight,81.9,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0326,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-03-04,2026-03-25,9.4,Insulated Railcar,76.5,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0327,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-05-15,2028-05-14,23.2,Refrigerated Truck,99.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0328,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-05-20,2027-05-20,20.7,Ocean Cargo Container,84.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0329,Extra Virgin Olive Oil,SUP010,Mediterranean Olive Co,Greece,2026-02-26,2027-02-26,29.2,Ocean Cargo Container,42.1,Medium,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0330,Frozen Beef Patties,SUP003,Andes Agri Corp,Chile,2026-01-26,2026-07-25,-19.9,Refrigerated Truck,94.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0331,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-04-01,2026-04-07,-1.3,Air Freight,89.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0332,Extra Virgin Olive Oil,SUP010,Mediterranean Olive Co,Greece,2026-01-08,2027-01-08,20.7,Air Freight,89.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0333,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-03-21,2027-03-21,12.3,Air Freight,75.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0334,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-02-03,2026-02-09,1.2,Ocean Cargo Container,76.5,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0335,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-01-19,2026-01-24,1.5,Refrigerated Truck,83.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0336,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-05-05,2026-05-26,9.8,Ocean Cargo Container,80.6,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0337,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-03-20,2026-04-10,5.9,Refrigerated Truck,98.7,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0338,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-01-09,2028-01-09,27.1,Air Freight,91.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0339,Dark Chocolate Bars,SUP003,Andes Agri Corp,Chile,2026-03-26,2027-03-26,17.9,Air Freight,90.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0340,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-01-03,2027-01-03,15.7,Ocean Cargo Container,94.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0341,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-04-23,2026-05-07,3.7,Insulated Railcar,97.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0342,Jasmine Rice 5kg,SUP002,EuroDairy Ltd,Netherlands,2026-05-03,2028-05-02,26.4,Air Freight,79.1,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0343,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-01-27,2027-01-27,18.8,Refrigerated Truck,88.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0344,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-05-04,2026-05-11,0.6,Insulated Railcar,78.9,Medium,Active,Non-Compliant,Fail,7,Low Risk
+PROD0345,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-05-22,2026-11-18,-20.9,Ocean Cargo Container,82.4,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0346,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-05-21,2028-05-20,20.4,Insulated Railcar,77.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0347,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-02-13,2026-02-27,2.4,Refrigerated Truck,82.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0348,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-01-24,2027-01-24,14.2,Insulated Railcar,84.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0349,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-04-30,2026-07-29,4.8,Air Freight,93.8,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0350,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-05-19,2026-05-26,-1.1,Refrigerated Truck,96.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0351,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-05-02,2028-05-01,19.5,Insulated Railcar,97.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0352,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-05-13,2026-05-18,2.1,Refrigerated Truck,98.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0353,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-02-19,2026-03-12,9.9,Insulated Railcar,80.0,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0354,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-03-08,2026-03-29,9.0,Refrigerated Truck,84.7,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0355,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-05-14,2027-05-14,22.9,Insulated Railcar,77.8,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0356,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-01-28,2026-02-03,-0.9,Ocean Cargo Container,96.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0357,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-05-02,2027-05-02,20.1,Air Freight,61.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0358,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-01-13,2027-01-13,24.0,Refrigerated Truck,83.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0359,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-05-06,2026-08-04,6.9,Air Freight,78.4,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0360,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-04-17,2027-04-17,19.4,Insulated Railcar,93.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0361,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-05-12,2027-05-12,22.1,Insulated Railcar,78.4,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0362,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-03-05,2026-09-01,-16.8,Ocean Cargo Container,64.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0363,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-04-12,2027-04-12,12.2,Ocean Cargo Container,87.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0364,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-05-22,2027-05-22,17.4,Refrigerated Truck,82.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0365,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-02-24,2026-03-17,8.4,Ocean Cargo Container,91.3,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0366,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-02-03,2026-02-17,1.0,Ocean Cargo Container,90.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0367,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-04-07,2026-07-06,3.1,Ocean Cargo Container,91.9,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0368,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-01-27,2028-01-27,35.0,Ocean Cargo Container,59.7,Medium,No Recall,Non-Compliant,Fail,730,High Risk
+PROD0369,Dark Chocolate Bars,SUP002,EuroDairy Ltd,Netherlands,2026-03-28,2027-03-28,17.2,Ocean Cargo Container,91.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0370,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-02-08,2026-05-09,2.3,Insulated Railcar,91.5,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0371,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-03-17,2026-03-31,2.2,Refrigerated Truck,89.6,Low,No Recall,Non-Compliant,Pass,14,Low Risk
+PROD0372,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-05-17,2027-05-17,24.4,Ocean Cargo Container,87.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0373,Fresh Strawberries,SUP003,Andes Agri Corp,Chile,2026-03-17,2026-03-22,1.1,Air Freight,98.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0374,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-04-01,2026-04-08,-0.3,Ocean Cargo Container,84.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0375,Dark Chocolate Bars,SUP002,EuroDairy Ltd,Netherlands,2026-05-01,2027-05-01,15.5,Refrigerated Truck,86.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0376,Fresh Salmon Fillet,SUP007,LatAm Citrus Group,Brazil,2026-05-16,2026-05-23,1.4,Air Freight,99.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0377,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-02-06,2026-02-12,1.1,Insulated Railcar,83.3,Low,Active,Non-Compliant,Pass,6,Low Risk
+PROD0378,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-04-26,2026-05-10,1.5,Air Freight,87.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0379,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-04-22,2026-04-29,1.9,Insulated Railcar,75.1,Medium,No Recall,Non-Compliant,Fail,7,Low Risk
+PROD0380,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-02-18,2027-02-18,26.0,Air Freight,47.9,Medium,Active,Non-Compliant,Fail,365,High Risk
+PROD0381,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-05-31,2028-05-30,15.7,Ocean Cargo Container,86.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0382,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-04-22,2026-04-27,1.4,Insulated Railcar,84.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0383,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-02-28,2028-02-28,18.2,Refrigerated Truck,89.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0384,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-04-07,2027-04-07,20.3,Refrigerated Truck,89.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0385,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-01-13,2026-01-20,-0.5,Ocean Cargo Container,86.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0386,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-04-18,2026-05-02,1.8,Air Freight,85.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0387,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-01-31,2026-02-05,1.7,Air Freight,94.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0388,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-04-15,2026-10-12,-20.0,Air Freight,92.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0389,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-01-04,2026-07-03,-18.7,Insulated Railcar,78.7,Medium,No Recall,Compliant,Pass,180,Low Risk
+PROD0390,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-03-01,2026-03-08,-0.9,Refrigerated Truck,77.5,Medium,No Recall,Compliant,Pass,7,Low Risk
+PROD0391,Extra Virgin Olive Oil,SUP006,Nordic Meat Packers,Denmark,2026-04-20,2027-04-20,22.6,Refrigerated Truck,75.2,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0392,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-03-10,2027-03-10,16.9,Air Freight,77.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0393,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-05-03,2026-08-01,6.0,Refrigerated Truck,78.3,Medium,No Recall,Compliant,Pass,90,Medium Risk
+PROD0394,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-05-26,2026-06-01,-0.5,Ocean Cargo Container,90.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0395,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-05-05,2026-05-26,5.2,Ocean Cargo Container,91.4,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0396,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-05-25,2026-05-30,2.7,Refrigerated Truck,85.8,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0397,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-04-09,2027-04-09,17.4,Refrigerated Truck,75.3,Medium,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0398,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-05-06,2026-05-27,6.4,Air Freight,88.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0399,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-04-28,2026-10-25,-21.6,Insulated Railcar,86.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0400,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-01-27,2027-01-27,15.3,Refrigerated Truck,94.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0401,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-05-24,2026-08-22,6.8,Ocean Cargo Container,95.6,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0402,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-05-24,2027-05-24,16.3,Ocean Cargo Container,92.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0403,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-03-29,2026-09-25,-18.8,Ocean Cargo Container,92.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0404,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-02-05,2026-02-26,7.0,Ocean Cargo Container,90.3,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0405,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-04-28,2028-04-27,20.1,Insulated Railcar,76.2,Medium,No Recall,Non-Compliant,Fail,730,High Risk
+PROD0406,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-02-04,2026-02-10,-3.8,Insulated Railcar,69.4,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0407,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-02-14,2026-03-07,6.9,Ocean Cargo Container,87.6,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0408,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-03-12,2026-03-18,-0.8,Air Freight,78.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0409,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-05-22,2026-05-27,2.1,Ocean Cargo Container,92.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0410,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-05-09,2026-05-30,8.6,Ocean Cargo Container,89.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0411,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-03-15,2028-03-14,15.2,Refrigerated Truck,75.6,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0412,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-02-11,2026-08-10,-21.4,Refrigerated Truck,92.3,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0413,Fresh Strawberries,SUP001,Global Fresh Farms,USA,2026-04-02,2026-04-07,2.7,Air Freight,93.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0414,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-03-15,2026-09-11,-20.5,Insulated Railcar,98.9,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0415,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-01-14,2027-01-14,27.0,Insulated Railcar,69.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0416,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-02-20,2026-02-25,1.2,Air Freight,99.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0417,Premium Avocados,SUP009,Mekong Rice Exporters,Vietnam,2026-01-31,2026-02-21,7.8,Air Freight,79.0,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0418,Dark Chocolate Bars,SUP003,Andes Agri Corp,Chile,2026-01-11,2027-01-11,12.3,Ocean Cargo Container,87.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0419,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-03-23,2027-03-23,20.2,Air Freight,85.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0420,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-02-26,2026-03-05,-0.7,Ocean Cargo Container,80.5,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0421,Fresh Strawberries,SUP008,AfriCocoa Co,Ghana,2026-05-24,2026-05-29,0.5,Ocean Cargo Container,86.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0422,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-03-04,2026-03-10,-0.7,Refrigerated Truck,84.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0423,Cheddar Cheese Blocks,SUP001,Global Fresh Farms,USA,2026-05-13,2026-08-11,6.0,Insulated Railcar,87.2,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0424,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-05-12,2026-11-08,-18.1,Refrigerated Truck,90.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0425,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-01-27,2026-07-26,-18.5,Insulated Railcar,91.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0426,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-04-28,2026-05-19,5.4,Air Freight,94.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0427,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-03-08,2026-03-14,-0.4,Ocean Cargo Container,75.4,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0428,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-05-30,2026-06-05,6.4,Ocean Cargo Container,72.5,Medium,No Recall,Non-Compliant,Fail,6,Medium Risk
+PROD0429,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-01-23,2026-04-23,3.9,Refrigerated Truck,86.8,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0430,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-05-20,2026-06-10,6.5,Ocean Cargo Container,98.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0431,Fresh Strawberries,SUP003,Andes Agri Corp,Chile,2026-02-01,2026-02-06,6.3,Insulated Railcar,58.8,High,Active,Non-Compliant,Fail,5,Medium Risk
+PROD0432,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-04-16,2027-04-16,16.4,Air Freight,80.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0433,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-02-16,2026-08-15,-21.8,Insulated Railcar,91.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0434,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-01-26,2026-02-02,1.8,Ocean Cargo Container,78.2,Medium,No Recall,Compliant,Pass,7,Low Risk
+PROD0435,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-03-23,2026-03-30,0.6,Air Freight,89.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0436,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-02-13,2027-02-13,27.0,Air Freight,64.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0437,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-03-26,2027-03-26,18.6,Ocean Cargo Container,87.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0438,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-03-13,2026-03-19,0.2,Ocean Cargo Container,93.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0439,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-05-10,2026-05-17,0.3,Air Freight,97.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0440,Fresh Strawberries,SUP009,Mekong Rice Exporters,Vietnam,2026-05-01,2026-05-06,1.5,Ocean Cargo Container,78.3,Medium,Active,Non-Compliant,Fail,5,Low Risk
+PROD0441,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-02-12,2026-02-26,1.5,Air Freight,93.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0442,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-02-26,2027-02-26,17.6,Air Freight,76.1,Medium,Active,Non-Compliant,Fail,365,High Risk
+PROD0443,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-01-11,2027-01-11,16.2,Ocean Cargo Container,95.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0444,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-02-14,2026-02-19,2.0,Refrigerated Truck,87.9,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0445,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-04-14,2026-10-11,-20.1,Insulated Railcar,97.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0446,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-02-12,2026-03-05,6.4,Air Freight,79.7,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0447,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-04-17,2026-04-24,-0.1,Insulated Railcar,87.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0448,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-03-04,2028-03-03,33.3,Air Freight,44.7,High,No Recall,Compliant,Pass,730,High Risk
+PROD0449,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-02-16,2026-03-09,9.8,Refrigerated Truck,97.0,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0450,Cheddar Cheese Blocks,SUP002,EuroDairy Ltd,Netherlands,2026-02-25,2026-05-26,6.3,Air Freight,80.5,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0451,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-02-16,2026-03-09,5.8,Ocean Cargo Container,98.1,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0452,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-04-07,2026-04-14,-1.2,Insulated Railcar,95.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0453,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-01-10,2026-01-31,8.8,Refrigerated Truck,87.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0454,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-01-01,2026-01-07,0.6,Insulated Railcar,84.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0455,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-02-28,2026-03-05,2.4,Ocean Cargo Container,89.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0456,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-04-19,2026-04-25,-1.1,Refrigerated Truck,82.1,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0457,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-02-18,2028-02-18,34.0,Refrigerated Truck,60.2,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0458,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-04-15,2026-10-12,-19.4,Ocean Cargo Container,81.5,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0459,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-03-12,2026-03-18,-1.2,Insulated Railcar,79.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0460,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-03-30,2026-06-28,2.7,Refrigerated Truck,93.7,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0461,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-02-24,2026-03-17,9.0,Refrigerated Truck,79.0,Medium,No Recall,Compliant,Pass,21,High Risk
+PROD0462,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-04-22,2027-04-22,14.2,Refrigerated Truck,93.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0463,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-05-14,2028-05-13,15.9,Air Freight,91.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0464,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-03-15,2026-09-11,-20.0,Air Freight,90.4,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0465,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-01-01,2027-01-01,17.8,Insulated Railcar,83.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0466,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-05-13,2026-05-19,5.8,Refrigerated Truck,59.2,Medium,No Recall,Non-Compliant,Fail,6,Medium Risk
+PROD0467,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-02-19,2026-05-20,2.0,Air Freight,85.2,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0468,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-03-17,2026-03-24,0.1,Ocean Cargo Container,96.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0469,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-04-24,2026-04-30,1.1,Ocean Cargo Container,99.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0470,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-01-08,2027-01-08,14.3,Air Freight,91.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0471,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-04-01,2027-04-01,13.5,Air Freight,50.1,Medium,Active,Non-Compliant,Fail,365,High Risk
+PROD0472,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-03-22,2026-04-12,6.3,Air Freight,87.5,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0473,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-02-22,2026-08-21,-18.7,Ocean Cargo Container,78.9,Medium,No Recall,Compliant,Pass,180,Low Risk
+PROD0474,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-01-02,2027-01-02,12.3,Insulated Railcar,84.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0475,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-05-06,2026-05-12,0.0,Insulated Railcar,80.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0476,Organic Milk 1L,SUP009,Mekong Rice Exporters,Vietnam,2026-04-19,2026-05-03,2.5,Insulated Railcar,96.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0477,Dark Chocolate Bars,SUP002,EuroDairy Ltd,Netherlands,2026-05-13,2027-05-13,12.1,Air Freight,84.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0478,Extra Virgin Olive Oil,SUP010,Mediterranean Olive Co,Greece,2026-03-08,2027-03-08,17.7,Ocean Cargo Container,84.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0479,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-04-06,2026-10-03,-20.2,Air Freight,99.5,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0480,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-03-02,2026-03-09,-1.2,Air Freight,86.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0481,Jasmine Rice 5kg,SUP008,AfriCocoa Co,Ghana,2026-02-04,2028-02-04,22.8,Ocean Cargo Container,94.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0482,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-01-13,2026-01-18,0.7,Ocean Cargo Container,86.9,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0483,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-03-08,2027-03-08,17.6,Ocean Cargo Container,83.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0484,Extra Virgin Olive Oil,SUP010,Mediterranean Olive Co,Greece,2026-02-20,2027-02-20,20.4,Ocean Cargo Container,83.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0485,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-01-21,2027-01-21,15.8,Air Freight,96.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0486,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-05-27,2027-05-27,15.8,Ocean Cargo Container,80.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0487,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-04-12,2026-07-11,6.3,Ocean Cargo Container,93.7,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0488,Dark Chocolate Bars,SUP007,LatAm Citrus Group,Brazil,2026-02-12,2027-02-12,16.4,Ocean Cargo Container,98.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0489,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-02-12,2026-02-19,1.7,Insulated Railcar,88.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0490,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-01-22,2028-01-22,16.3,Insulated Railcar,82.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0491,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-02-02,2026-05-03,2.1,Ocean Cargo Container,96.5,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0492,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-05-19,2027-05-19,12.8,Air Freight,89.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0493,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-05-15,2026-05-21,1.6,Insulated Railcar,88.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0494,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-04-04,2027-04-04,12.1,Air Freight,83.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0495,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-05-03,2026-05-17,3.4,Air Freight,94.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0496,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-05-24,2026-11-20,-19.1,Insulated Railcar,95.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0497,Fresh Salmon Fillet,SUP007,LatAm Citrus Group,Brazil,2026-03-03,2026-03-10,0.5,Ocean Cargo Container,82.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0498,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-02-18,2026-05-19,3.4,Insulated Railcar,90.4,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0499,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-02-18,2026-02-24,1.9,Refrigerated Truck,79.6,Medium,Active,Non-Compliant,Fail,6,Low Risk
+PROD0500,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-03-01,2027-03-01,8.7,Insulated Railcar,50.9,Medium,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0501,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-01-21,2026-02-04,1.2,Insulated Railcar,76.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0502,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-01-04,2026-04-04,3.2,Insulated Railcar,81.2,Low,Active,Non-Compliant,Pass,90,Low Risk
+PROD0503,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-02-23,2026-03-02,-0.8,Ocean Cargo Container,79.0,Medium,No Recall,Compliant,Pass,7,Low Risk
+PROD0504,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-04-03,2026-07-02,3.1,Refrigerated Truck,80.9,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0505,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-03-12,2026-03-26,1.7,Refrigerated Truck,89.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0506,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-04-06,2026-04-12,0.0,Ocean Cargo Container,98.3,Low,No Recall,Non-Compliant,Pass,6,Low Risk
+PROD0507,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-02-09,2026-02-23,1.4,Air Freight,82.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0508,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-02-19,2027-02-19,27.5,Air Freight,48.8,High,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0509,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-05-19,2026-05-24,1.0,Ocean Cargo Container,83.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0510,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-02-11,2026-02-17,-0.8,Ocean Cargo Container,88.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0511,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-02-17,2026-02-22,1.4,Air Freight,83.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0512,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-02-18,2026-02-23,1.9,Ocean Cargo Container,83.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0513,Fresh Salmon Fillet,SUP002,EuroDairy Ltd,Netherlands,2026-05-14,2026-05-21,1.8,Air Freight,96.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0514,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-01-26,2027-01-26,21.6,Insulated Railcar,63.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0515,Frozen Beef Patties,SUP010,Mediterranean Olive Co,Greece,2026-01-19,2026-07-18,-13.3,Insulated Railcar,72.5,Medium,No Recall,Non-Compliant,Fail,180,Low Risk
+PROD0516,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-05-23,2026-06-06,3.5,Refrigerated Truck,95.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0517,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-03-19,2026-04-02,2.6,Refrigerated Truck,93.1,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0518,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-05-15,2026-11-11,-18.2,Insulated Railcar,93.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0519,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-04-28,2026-05-04,-1.6,Air Freight,88.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0520,Premium Avocados,SUP009,Mekong Rice Exporters,Vietnam,2026-04-24,2026-05-15,7.8,Ocean Cargo Container,96.1,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0521,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-03-03,2028-03-02,26.5,Ocean Cargo Container,84.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0522,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-01-09,2028-01-09,22.8,Ocean Cargo Container,75.2,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0523,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-05-22,2026-06-05,2.7,Refrigerated Truck,75.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0524,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-05-30,2026-08-28,3.5,Insulated Railcar,89.2,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0525,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-05-04,2026-05-11,0.8,Refrigerated Truck,89.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0526,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-01-21,2026-01-27,-0.7,Insulated Railcar,85.4,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0527,Frozen Beef Patties,SUP010,Mediterranean Olive Co,Greece,2026-01-03,2026-07-02,-21.8,Refrigerated Truck,83.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0528,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-02-26,2027-02-26,25.0,Insulated Railcar,93.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0529,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-04-21,2026-04-28,-1.5,Refrigerated Truck,86.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0530,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-03-09,2026-03-14,2.4,Air Freight,94.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0531,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-04-12,2026-10-09,-19.5,Air Freight,81.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0532,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-05-28,2028-05-27,21.4,Ocean Cargo Container,79.8,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0533,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-02-13,2026-02-27,4.0,Insulated Railcar,90.6,Low,No Recall,Compliant,Pass,14,Medium Risk
+PROD0534,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-04-06,2026-10-03,-21.7,Refrigerated Truck,81.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0535,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-01-04,2026-01-25,6.5,Insulated Railcar,75.6,Medium,No Recall,Compliant,Pass,21,Medium Risk
+PROD0536,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-05-21,2026-05-26,0.9,Refrigerated Truck,84.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0537,Fresh Strawberries,SUP001,Global Fresh Farms,USA,2026-03-07,2026-03-12,2.5,Ocean Cargo Container,76.3,Medium,No Recall,Compliant,Pass,5,Low Risk
+PROD0538,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-01-28,2026-04-28,11.5,Insulated Railcar,48.1,Medium,No Recall,Compliant,Pass,90,High Risk
+PROD0539,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-05-17,2027-05-17,17.8,Refrigerated Truck,76.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0540,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-01-05,2028-01-05,24.4,Air Freight,99.9,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0541,Cheddar Cheese Blocks,SUP001,Global Fresh Farms,USA,2026-03-07,2026-06-05,6.1,Refrigerated Truck,98.6,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0542,Frozen Beef Patties,SUP003,Andes Agri Corp,Chile,2026-03-29,2026-09-25,-21.6,Insulated Railcar,88.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0543,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-03-03,2026-08-30,-20.8,Ocean Cargo Container,86.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0544,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-05-19,2026-06-09,5.7,Air Freight,85.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0545,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-02-10,2026-03-03,9.7,Refrigerated Truck,79.6,Medium,No Recall,Compliant,Pass,21,High Risk
+PROD0546,Jasmine Rice 5kg,SUP007,LatAm Citrus Group,Brazil,2026-03-19,2028-03-18,28.4,Ocean Cargo Container,78.8,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0547,Organic Milk 1L,SUP010,Mediterranean Olive Co,Greece,2026-03-10,2026-03-24,2.8,Air Freight,92.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0548,Dark Chocolate Bars,SUP003,Andes Agri Corp,Chile,2026-05-09,2027-05-09,15.9,Air Freight,96.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0549,Premium Avocados,SUP003,Andes Agri Corp,Chile,2026-02-19,2026-03-12,9.8,Ocean Cargo Container,98.8,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0550,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-01-17,2026-07-16,-20.2,Insulated Railcar,92.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0551,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-04-14,2026-10-11,-18.7,Ocean Cargo Container,84.9,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0552,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-05-18,2026-05-24,1.1,Refrigerated Truck,86.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0553,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-05-13,2026-05-27,1.1,Insulated Railcar,87.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0554,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-03-16,2026-03-30,3.3,Ocean Cargo Container,86.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0555,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-05-13,2026-05-19,0.6,Refrigerated Truck,93.1,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0556,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-02-04,2026-02-10,-1.9,Insulated Railcar,89.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0557,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-01-24,2026-07-23,-18.4,Air Freight,93.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0558,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-04-03,2026-04-10,0.9,Air Freight,84.5,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0559,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-05-25,2026-06-15,5.8,Air Freight,79.5,Medium,Active,Non-Compliant,Fail,21,Medium Risk
+PROD0560,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-02-16,2027-02-16,13.2,Ocean Cargo Container,75.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0561,Fresh Strawberries,SUP001,Global Fresh Farms,USA,2026-05-07,2026-05-12,1.7,Insulated Railcar,86.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0562,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-05-21,2026-06-04,3.5,Air Freight,76.2,Medium,No Recall,Compliant,Pass,14,Low Risk
+PROD0563,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-01-09,2026-01-23,1.9,Refrigerated Truck,76.2,Low,Active,Non-Compliant,Pass,14,Low Risk
+PROD0564,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-05-27,2026-08-25,4.3,Ocean Cargo Container,98.3,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0565,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-04-05,2026-07-04,5.8,Refrigerated Truck,82.3,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0566,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-05-15,2026-08-13,3.0,Refrigerated Truck,77.7,Medium,No Recall,Non-Compliant,Fail,90,Low Risk
+PROD0567,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-04-20,2026-04-26,0.1,Ocean Cargo Container,98.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0568,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-05-08,2027-05-08,15.7,Ocean Cargo Container,99.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0569,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-01-31,2026-02-14,2.8,Insulated Railcar,85.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0570,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-01-03,2026-01-08,1.1,Refrigerated Truck,82.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0571,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-01-30,2027-01-30,22.2,Refrigerated Truck,95.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0572,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-05-02,2027-05-02,19.8,Insulated Railcar,97.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0573,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-04-16,2027-04-16,20.2,Ocean Cargo Container,88.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0574,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-04-01,2026-04-07,1.4,Ocean Cargo Container,99.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0575,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-04-10,2026-05-01,8.9,Ocean Cargo Container,92.6,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0576,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-04-16,2026-04-30,2.1,Ocean Cargo Container,80.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0577,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-01-10,2026-01-17,-0.2,Refrigerated Truck,95.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0578,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-03-29,2026-04-19,7.6,Ocean Cargo Container,78.6,Medium,No Recall,Compliant,Pass,21,Medium Risk
+PROD0579,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-04-10,2026-04-24,1.0,Refrigerated Truck,92.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0580,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-04-30,2026-05-07,1.1,Ocean Cargo Container,75.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0581,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-02-21,2026-08-20,-20.7,Insulated Railcar,91.8,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0582,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-01-30,2026-02-20,13.5,Refrigerated Truck,47.2,Medium,Active,Non-Compliant,Fail,21,High Risk
+PROD0583,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-03-04,2026-06-02,6.5,Insulated Railcar,76.3,Medium,No Recall,Non-Compliant,Fail,90,Medium Risk
+PROD0584,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-04-09,2026-04-23,1.5,Insulated Railcar,90.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0585,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-01-21,2026-07-20,-20.1,Air Freight,77.3,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0586,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-05-01,2026-07-30,6.3,Ocean Cargo Container,97.8,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0587,Extra Virgin Olive Oil,SUP006,Nordic Meat Packers,Denmark,2026-04-27,2027-04-27,16.1,Insulated Railcar,86.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0588,Extra Virgin Olive Oil,SUP010,Mediterranean Olive Co,Greece,2026-05-28,2027-05-28,23.2,Refrigerated Truck,83.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0589,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-04-29,2026-07-28,5.1,Air Freight,99.3,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0590,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-04-21,2027-04-21,22.9,Air Freight,79.3,Medium,Active,Non-Compliant,Fail,365,High Risk
+PROD0591,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-03-25,2026-03-31,-1.3,Insulated Railcar,76.7,Medium,Active,Non-Compliant,Fail,6,Low Risk
+PROD0592,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-02-25,2026-03-11,3.7,Refrigerated Truck,93.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0593,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-03-16,2027-03-16,13.2,Ocean Cargo Container,82.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0594,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-03-30,2026-06-28,5.1,Insulated Railcar,96.2,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0595,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-05-21,2026-06-04,-1.3,Ocean Cargo Container,43.8,Medium,No Recall,Compliant,Pass,14,Low Risk
+PROD0596,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-03-23,2026-03-29,-0.3,Air Freight,91.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0597,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-04-09,2026-10-06,-20.3,Ocean Cargo Container,99.9,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0598,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-01-19,2026-02-09,9.4,Insulated Railcar,99.4,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0599,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-04-27,2026-05-18,9.7,Air Freight,86.4,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0600,Dark Chocolate Bars,SUP007,LatAm Citrus Group,Brazil,2026-04-01,2027-04-01,12.0,Insulated Railcar,96.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0601,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-04-16,2026-04-21,0.6,Refrigerated Truck,89.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0602,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-05-04,2026-05-11,0.9,Ocean Cargo Container,86.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0603,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-03-04,2026-03-10,1.8,Refrigerated Truck,92.1,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0604,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-01-14,2026-01-20,-2.0,Insulated Railcar,87.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0605,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-04-01,2027-04-01,17.9,Refrigerated Truck,92.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0606,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-03-08,2026-06-06,2.8,Refrigerated Truck,91.4,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0607,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-03-15,2026-03-21,-1.7,Ocean Cargo Container,81.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0608,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-01-04,2026-04-04,6.6,Air Freight,91.5,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0609,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-03-02,2026-03-23,9.3,Ocean Cargo Container,99.6,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0610,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-05-07,2026-05-13,-0.5,Insulated Railcar,93.1,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0611,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-01-14,2026-01-20,-1.5,Air Freight,86.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0612,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-03-01,2027-03-01,14.8,Air Freight,88.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0613,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-04-08,2026-07-07,5.4,Refrigerated Truck,77.4,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0614,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-03-11,2028-03-10,16.5,Insulated Railcar,86.5,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0615,Frozen Beef Patties,SUP010,Mediterranean Olive Co,Greece,2026-02-19,2026-08-18,-18.0,Ocean Cargo Container,88.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0616,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-04-16,2026-04-23,-0.2,Air Freight,93.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0617,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-01-24,2026-02-07,3.7,Air Freight,98.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0618,Fresh Salmon Fillet,SUP002,EuroDairy Ltd,Netherlands,2026-02-03,2026-02-10,0.6,Air Freight,97.4,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0619,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-04-30,2026-07-29,4.3,Ocean Cargo Container,94.2,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0620,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-02-11,2027-02-11,15.6,Insulated Railcar,83.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0621,Cheddar Cheese Blocks,SUP003,Andes Agri Corp,Chile,2026-04-23,2026-07-22,3.0,Insulated Railcar,79.5,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0622,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-02-25,2026-03-02,1.6,Ocean Cargo Container,77.6,Medium,No Recall,Compliant,Pass,5,Low Risk
+PROD0623,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-01-05,2026-04-05,5.2,Refrigerated Truck,91.6,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0624,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-05-28,2027-05-28,28.8,Insulated Railcar,56.7,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0625,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-05-04,2026-05-18,4.0,Ocean Cargo Container,92.0,Low,No Recall,Compliant,Pass,14,Medium Risk
+PROD0626,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-05-17,2026-05-24,1.4,Ocean Cargo Container,91.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0627,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-02-18,2026-03-04,1.3,Ocean Cargo Container,87.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0628,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-02-05,2027-02-05,19.1,Air Freight,57.1,High,No Recall,Compliant,Pass,365,High Risk
+PROD0629,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-04-26,2027-04-26,9.0,Ocean Cargo Container,67.6,Medium,Active,Non-Compliant,Fail,365,High Risk
+PROD0630,Fresh Strawberries,SUP008,AfriCocoa Co,Ghana,2026-05-18,2026-05-23,2.8,Refrigerated Truck,93.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0631,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-01-12,2026-01-26,1.0,Refrigerated Truck,97.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0632,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-02-13,2026-02-20,1.3,Refrigerated Truck,87.4,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0633,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-02-21,2026-08-20,-18.1,Insulated Railcar,83.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0634,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-02-05,2026-02-11,-1.1,Refrigerated Truck,89.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0635,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-02-06,2026-02-13,-0.5,Air Freight,86.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0636,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-01-26,2026-02-09,2.1,Air Freight,75.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0637,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-01-23,2026-02-06,1.9,Insulated Railcar,92.3,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0638,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-04-26,2026-07-25,5.1,Refrigerated Truck,89.9,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0639,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-03-19,2026-03-25,-5.3,Refrigerated Truck,74.5,Medium,No Recall,Non-Compliant,Fail,6,Low Risk
+PROD0640,Fresh Strawberries,SUP009,Mekong Rice Exporters,Vietnam,2026-02-26,2026-03-03,1.0,Refrigerated Truck,79.8,Medium,No Recall,Non-Compliant,Fail,5,Low Risk
+PROD0641,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-01-14,2026-02-04,7.2,Ocean Cargo Container,90.4,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0642,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-01-27,2027-01-27,13.1,Refrigerated Truck,87.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0643,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-05-29,2026-11-25,-19.3,Ocean Cargo Container,80.8,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0644,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-03-02,2026-08-29,-20.5,Air Freight,76.8,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0645,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-02-25,2028-02-25,20.8,Air Freight,86.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0646,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-02-21,2027-02-21,20.7,Ocean Cargo Container,78.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0647,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-02-26,2026-03-19,8.9,Air Freight,89.5,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0648,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-04-16,2026-10-13,-18.0,Insulated Railcar,95.9,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0649,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-03-05,2028-03-04,28.4,Air Freight,97.8,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0650,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-01-11,2028-01-11,22.6,Insulated Railcar,88.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0651,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-05-07,2026-05-14,-2.0,Insulated Railcar,98.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0652,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-01-24,2026-04-24,10.7,Air Freight,64.6,Medium,No Recall,Non-Compliant,Fail,90,High Risk
+PROD0653,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-02-17,2026-03-10,7.3,Refrigerated Truck,96.5,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0654,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-01-09,2027-01-09,22.0,Air Freight,94.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0655,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-05-12,2027-05-12,23.9,Refrigerated Truck,84.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0656,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-04-04,2026-04-18,1.2,Air Freight,78.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0657,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-05-29,2026-06-05,1.0,Air Freight,83.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0658,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-03-12,2026-03-17,1.6,Refrigerated Truck,86.8,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0659,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-04-26,2026-05-01,2.9,Refrigerated Truck,79.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0660,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-03-15,2028-03-14,17.5,Refrigerated Truck,92.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0661,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-01-06,2026-07-05,-19.8,Air Freight,86.8,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0662,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-02-18,2026-03-04,1.7,Ocean Cargo Container,85.3,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0663,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-05-16,2027-05-16,18.0,Air Freight,97.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0664,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-05-04,2026-08-02,6.2,Air Freight,83.8,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0665,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-02-11,2026-03-04,9.9,Air Freight,79.0,Medium,No Recall,Non-Compliant,Pass,21,High Risk
+PROD0666,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-04-05,2027-04-05,12.2,Ocean Cargo Container,99.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0667,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-02-11,2027-02-11,12.1,Insulated Railcar,94.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0668,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-01-02,2027-01-02,20.1,Ocean Cargo Container,86.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0669,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-05-25,2026-05-31,-0.6,Refrigerated Truck,93.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0670,Premium Avocados,SUP009,Mekong Rice Exporters,Vietnam,2026-01-30,2026-02-20,9.2,Insulated Railcar,83.9,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0671,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-05-30,2026-06-05,1.1,Air Freight,75.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0672,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-04-11,2026-04-18,0.4,Refrigerated Truck,97.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0673,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-04-05,2026-04-26,2.0,Ocean Cargo Container,74.2,Medium,No Recall,Compliant,Pass,21,Low Risk
+PROD0674,Dark Chocolate Bars,SUP007,LatAm Citrus Group,Brazil,2026-04-24,2027-04-24,17.8,Insulated Railcar,93.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0675,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-01-23,2026-01-29,2.0,Ocean Cargo Container,76.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0676,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-04-17,2028-04-16,23.5,Air Freight,80.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0677,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-05-06,2026-08-04,11.3,Ocean Cargo Container,57.3,Medium,No Recall,Compliant,Pass,90,High Risk
+PROD0678,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-03-09,2026-03-23,2.9,Refrigerated Truck,91.3,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0679,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-05-06,2028-05-05,15.4,Ocean Cargo Container,87.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0680,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-05-29,2026-06-04,-1.0,Insulated Railcar,99.4,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0681,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-05-28,2027-05-28,27.0,Refrigerated Truck,45.1,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0682,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-04-03,2026-04-17,2.1,Ocean Cargo Container,82.3,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0683,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-02-19,2026-02-26,-1.6,Air Freight,88.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0684,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-04-03,2026-07-02,6.1,Refrigerated Truck,78.4,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0685,Dark Chocolate Bars,SUP007,LatAm Citrus Group,Brazil,2026-03-29,2027-03-29,13.3,Air Freight,95.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0686,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-05-15,2026-05-20,2.3,Refrigerated Truck,85.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0687,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-01-05,2026-01-12,-0.5,Insulated Railcar,97.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0688,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-03-19,2027-03-19,29.3,Air Freight,44.5,High,No Recall,Compliant,Pass,365,High Risk
+PROD0689,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-02-03,2026-02-24,8.8,Refrigerated Truck,76.9,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0690,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-01-28,2026-02-11,7.6,Refrigerated Truck,56.4,Medium,No Recall,Compliant,Pass,14,Medium Risk
+PROD0691,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-02-01,2026-02-15,3.7,Air Freight,91.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0692,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-05-29,2026-06-19,7.5,Air Freight,87.6,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0693,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-05-16,2026-05-22,-0.9,Refrigerated Truck,99.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0694,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-05-02,2026-10-29,-20.2,Refrigerated Truck,79.5,Low,No Recall,Non-Compliant,Pass,180,Low Risk
+PROD0695,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-04-15,2026-04-20,0.8,Refrigerated Truck,88.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0696,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-05-23,2027-05-23,19.9,Insulated Railcar,82.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0697,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-02-27,2026-05-28,6.3,Air Freight,96.4,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0698,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-02-15,2027-02-15,21.7,Refrigerated Truck,53.9,High,Active,Non-Compliant,Fail,365,High Risk
+PROD0699,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-01-27,2028-01-27,17.5,Ocean Cargo Container,99.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0700,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-02-01,2026-02-07,0.0,Ocean Cargo Container,93.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0701,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-05-02,2028-05-01,29.8,Ocean Cargo Container,78.7,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0702,Cheddar Cheese Blocks,SUP008,AfriCocoa Co,Ghana,2026-05-08,2026-08-06,2.1,Refrigerated Truck,95.8,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0703,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-04-08,2026-04-22,1.9,Refrigerated Truck,94.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0704,Fresh Strawberries,SUP008,AfriCocoa Co,Ghana,2026-04-30,2026-05-05,1.7,Ocean Cargo Container,88.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0705,Fresh Strawberries,SUP009,Mekong Rice Exporters,Vietnam,2026-01-05,2026-01-10,1.6,Refrigerated Truck,84.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0706,Jasmine Rice 5kg,SUP008,AfriCocoa Co,Ghana,2026-04-28,2028-04-27,31.7,Ocean Cargo Container,71.0,Medium,No Recall,Non-Compliant,Fail,730,High Risk
+PROD0707,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-05-05,2026-08-03,4.5,Insulated Railcar,86.9,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0708,Fresh Strawberries,SUP001,Global Fresh Farms,USA,2026-04-11,2026-04-16,1.4,Ocean Cargo Container,94.2,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0709,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-01-12,2026-01-26,3.4,Refrigerated Truck,94.1,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0710,Jasmine Rice 5kg,SUP002,EuroDairy Ltd,Netherlands,2026-04-20,2028-04-19,20.3,Air Freight,81.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0711,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-01-17,2026-01-23,-1.3,Ocean Cargo Container,75.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0712,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-01-06,2028-01-06,29.8,Insulated Railcar,89.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0713,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-01-26,2026-02-02,0.0,Ocean Cargo Container,79.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0714,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-05-08,2028-05-07,16.1,Air Freight,82.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0715,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-02-27,2026-03-05,0.9,Refrigerated Truck,89.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0716,Raw Whole Chicken,SUP009,Mekong Rice Exporters,Vietnam,2026-05-02,2026-05-08,-1.7,Ocean Cargo Container,87.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0717,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-02-21,2026-02-26,1.8,Air Freight,97.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0718,Fresh Strawberries,SUP003,Andes Agri Corp,Chile,2026-05-28,2026-06-02,2.6,Insulated Railcar,81.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0719,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-05-25,2026-05-31,-1.2,Insulated Railcar,78.7,Medium,No Recall,Non-Compliant,Fail,6,Low Risk
+PROD0720,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-01-17,2028-01-17,19.0,Ocean Cargo Container,91.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0721,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-04-14,2026-04-20,-1.9,Ocean Cargo Container,86.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0722,Jasmine Rice 5kg,SUP007,LatAm Citrus Group,Brazil,2026-01-10,2028-01-10,15.4,Ocean Cargo Container,91.5,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0723,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-01-06,2026-01-20,1.9,Ocean Cargo Container,96.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0724,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-01-24,2028-01-24,27.6,Air Freight,77.8,Medium,No Recall,Non-Compliant,Fail,730,High Risk
+PROD0725,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-02-01,2026-02-08,1.3,Insulated Railcar,95.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0726,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-02-06,2028-02-06,19.1,Insulated Railcar,81.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0727,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-04-06,2027-04-06,15.3,Insulated Railcar,92.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0728,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-05-02,2026-05-23,5.1,Refrigerated Truck,96.0,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0729,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-03-06,2026-03-20,3.9,Ocean Cargo Container,97.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0730,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-04-24,2026-04-29,1.5,Ocean Cargo Container,82.5,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0731,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-02-23,2026-08-22,-20.2,Ocean Cargo Container,97.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0732,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-03-12,2028-03-11,29.1,Insulated Railcar,93.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0733,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-01-26,2027-01-26,20.1,Ocean Cargo Container,85.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0734,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-04-27,2026-05-02,2.1,Air Freight,90.8,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0735,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-04-13,2026-05-04,7.9,Refrigerated Truck,78.9,Medium,No Recall,Non-Compliant,Fail,21,Medium Risk
+PROD0736,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-05-03,2027-05-03,16.7,Ocean Cargo Container,95.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0737,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-02-16,2028-02-16,27.5,Air Freight,75.5,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0738,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-03-09,2027-03-09,14.4,Insulated Railcar,90.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0739,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-05-26,2027-05-26,19.4,Insulated Railcar,95.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0740,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-02-18,2026-08-17,-20.9,Insulated Railcar,84.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0741,Frozen Beef Patties,SUP010,Mediterranean Olive Co,Greece,2026-02-25,2026-08-24,-19.3,Insulated Railcar,79.5,Medium,No Recall,Compliant,Pass,180,Low Risk
+PROD0742,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-04-26,2026-07-25,5.4,Insulated Railcar,77.1,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0743,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-02-24,2027-02-24,22.4,Ocean Cargo Container,76.8,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0744,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-04-01,2026-09-28,-18.1,Refrigerated Truck,75.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0745,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-02-03,2028-02-03,23.7,Ocean Cargo Container,79.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0746,Dark Chocolate Bars,SUP003,Andes Agri Corp,Chile,2026-01-23,2027-01-23,12.9,Refrigerated Truck,82.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0747,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-04-03,2027-04-03,17.3,Ocean Cargo Container,87.9,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0748,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-05-06,2026-05-27,9.3,Insulated Railcar,76.3,Medium,No Recall,Compliant,Pass,21,High Risk
+PROD0749,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-03-08,2026-03-22,1.3,Insulated Railcar,76.0,Low,No Recall,Non-Compliant,Pass,14,Low Risk
+PROD0750,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-01-29,2027-01-29,12.7,Refrigerated Truck,80.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0751,Premium Avocados,SUP009,Mekong Rice Exporters,Vietnam,2026-03-11,2026-04-01,6.1,Refrigerated Truck,88.2,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0752,Jasmine Rice 5kg,SUP002,EuroDairy Ltd,Netherlands,2026-03-05,2028-03-04,28.3,Refrigerated Truck,82.1,Low,Active,Non-Compliant,Pass,730,High Risk
+PROD0753,Extra Virgin Olive Oil,SUP010,Mediterranean Olive Co,Greece,2026-01-28,2027-01-28,15.8,Insulated Railcar,86.4,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0754,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-03-26,2026-04-01,1.8,Ocean Cargo Container,98.7,Low,No Recall,Non-Compliant,Pass,6,Low Risk
+PROD0755,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-02-24,2026-03-02,-0.9,Refrigerated Truck,93.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0756,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-01-24,2026-01-30,1.9,Insulated Railcar,77.2,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0757,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-02-09,2028-02-09,21.5,Ocean Cargo Container,97.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0758,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-04-05,2027-04-05,23.9,Insulated Railcar,81.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0759,Fresh Salmon Fillet,SUP007,LatAm Citrus Group,Brazil,2026-04-05,2026-04-12,-0.3,Refrigerated Truck,87.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0760,Frozen Beef Patties,SUP003,Andes Agri Corp,Chile,2026-05-07,2026-11-03,-21.7,Insulated Railcar,85.9,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0761,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-02-08,2027-02-08,13.8,Air Freight,88.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0762,Organic Milk 1L,SUP009,Mekong Rice Exporters,Vietnam,2026-01-20,2026-02-03,2.5,Insulated Railcar,77.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0763,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-05-09,2026-05-15,6.0,Insulated Railcar,46.3,High,Active,Non-Compliant,Fail,6,Medium Risk
+PROD0764,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-03-22,2028-03-21,25.1,Ocean Cargo Container,83.5,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0765,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-02-17,2026-03-10,6.3,Refrigerated Truck,85.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0766,Jasmine Rice 5kg,SUP002,EuroDairy Ltd,Netherlands,2026-01-04,2028-01-04,25.4,Insulated Railcar,82.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0767,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-04-12,2026-04-18,-1.5,Air Freight,77.8,Medium,No Recall,Compliant,Pass,6,Low Risk
+PROD0768,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-02-07,2026-08-06,-19.5,Air Freight,77.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0769,Jasmine Rice 5kg,SUP001,Global Fresh Farms,USA,2026-01-30,2028-01-30,25.5,Insulated Railcar,86.8,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0770,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-02-21,2026-02-27,-0.4,Ocean Cargo Container,75.2,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0771,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-05-22,2027-05-22,14.4,Insulated Railcar,80.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0772,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-05-28,2026-06-11,3.7,Insulated Railcar,97.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0773,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-04-25,2026-05-01,-0.8,Air Freight,86.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0774,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-05-31,2026-06-05,2.0,Insulated Railcar,78.3,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0775,Jasmine Rice 5kg,SUP007,LatAm Citrus Group,Brazil,2026-04-03,2028-04-02,27.7,Air Freight,82.1,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0776,Dark Chocolate Bars,SUP003,Andes Agri Corp,Chile,2026-02-14,2027-02-14,12.6,Insulated Railcar,98.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0777,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-05-23,2026-11-19,-16.9,Ocean Cargo Container,52.5,High,No Recall,Non-Compliant,Fail,180,Low Risk
+PROD0778,Fresh Strawberries,SUP001,Global Fresh Farms,USA,2026-01-17,2026-01-22,1.1,Air Freight,87.2,Low,No Recall,Non-Compliant,Pass,5,Low Risk
+PROD0779,Organic Milk 1L,SUP009,Mekong Rice Exporters,Vietnam,2026-03-10,2026-03-24,3.6,Refrigerated Truck,92.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0780,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-01-29,2027-01-29,15.7,Refrigerated Truck,95.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0781,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-01-31,2026-02-07,-1.4,Ocean Cargo Container,92.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0782,Dark Chocolate Bars,SUP002,EuroDairy Ltd,Netherlands,2026-02-09,2027-02-09,12.8,Air Freight,86.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0783,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-05-02,2026-05-16,1.3,Ocean Cargo Container,92.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0784,Frozen Beef Patties,SUP003,Andes Agri Corp,Chile,2026-05-16,2026-11-12,-18.8,Insulated Railcar,98.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0785,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-01-08,2026-01-13,2.3,Refrigerated Truck,77.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0786,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-01-16,2026-02-06,9.6,Air Freight,97.6,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0787,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-04-18,2026-04-23,1.9,Ocean Cargo Container,93.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0788,Extra Virgin Olive Oil,SUP001,Global Fresh Farms,USA,2026-03-13,2027-03-13,16.5,Insulated Railcar,86.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0789,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-04-24,2026-04-29,2.5,Insulated Railcar,94.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0790,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-05-18,2026-05-25,1.0,Air Freight,88.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0791,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-05-11,2026-11-07,-19.0,Air Freight,75.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0792,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-05-10,2026-08-08,3.9,Ocean Cargo Container,78.1,Medium,Active,Non-Compliant,Fail,90,Low Risk
+PROD0793,Organic Milk 1L,SUP008,AfriCocoa Co,Ghana,2026-03-28,2026-04-11,4.0,Air Freight,83.8,Low,No Recall,Compliant,Pass,14,Medium Risk
+PROD0794,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-04-07,2026-04-13,-0.7,Air Freight,95.6,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0795,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-04-19,2026-04-26,-1.8,Air Freight,86.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0796,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-04-14,2027-04-14,18.9,Ocean Cargo Container,89.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0797,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-04-17,2027-04-17,12.8,Insulated Railcar,78.2,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0798,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-05-24,2026-06-07,2.8,Insulated Railcar,77.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0799,Organic Milk 1L,SUP009,Mekong Rice Exporters,Vietnam,2026-02-09,2026-02-23,2.1,Ocean Cargo Container,87.1,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0800,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-04-18,2026-05-09,14.6,Ocean Cargo Container,47.5,Medium,No Recall,Compliant,Pass,21,High Risk
+PROD0801,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-01-12,2027-01-12,20.7,Ocean Cargo Container,94.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0802,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-02-05,2026-02-11,-0.2,Insulated Railcar,78.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0803,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-04-15,2026-04-21,-0.6,Refrigerated Truck,99.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0804,Cheddar Cheese Blocks,SUP002,EuroDairy Ltd,Netherlands,2026-02-12,2026-05-13,6.0,Ocean Cargo Container,89.0,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0805,Fresh Strawberries,SUP002,EuroDairy Ltd,Netherlands,2026-02-19,2026-02-24,2.4,Air Freight,93.8,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0806,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-05-17,2026-05-31,-0.6,Air Freight,69.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0807,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-03-24,2026-03-29,2.7,Refrigerated Truck,83.5,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0808,Organic Milk 1L,SUP009,Mekong Rice Exporters,Vietnam,2026-03-23,2026-04-06,3.9,Air Freight,82.1,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0809,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-03-20,2026-03-27,-1.8,Ocean Cargo Container,79.5,Medium,Active,Non-Compliant,Fail,7,Low Risk
+PROD0810,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-04-16,2027-04-16,24.4,Refrigerated Truck,76.3,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0811,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-01-30,2026-02-04,1.9,Refrigerated Truck,87.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0812,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-03-10,2026-09-06,-21.6,Air Freight,82.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0813,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-02-22,2026-03-01,0.2,Air Freight,94.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0814,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-04-26,2028-04-25,34.3,Ocean Cargo Container,62.9,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0815,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-03-06,2027-03-06,14.1,Air Freight,89.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0816,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-05-17,2026-05-31,2.2,Refrigerated Truck,95.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0817,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-02-23,2026-05-24,3.6,Ocean Cargo Container,90.9,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0818,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-03-04,2027-03-04,13.3,Ocean Cargo Container,75.4,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0819,Organic Milk 1L,SUP001,Global Fresh Farms,USA,2026-02-14,2026-02-28,3.1,Insulated Railcar,88.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0820,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-01-08,2026-01-15,-0.2,Refrigerated Truck,83.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0821,Raw Whole Chicken,SUP006,Nordic Meat Packers,Denmark,2026-04-10,2026-04-16,0.8,Refrigerated Truck,78.1,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0822,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-02-26,2027-02-26,16.1,Ocean Cargo Container,79.8,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0823,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-05-07,2026-11-03,-20.0,Air Freight,75.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0824,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-05-09,2026-08-07,5.3,Air Freight,76.6,Medium,No Recall,Compliant,Pass,90,Medium Risk
+PROD0825,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-05-14,2026-05-20,1.4,Refrigerated Truck,99.8,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0826,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-03-06,2026-03-11,0.5,Insulated Railcar,91.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0827,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-04-21,2026-05-05,1.4,Insulated Railcar,87.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0828,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-01-13,2026-01-27,2.3,Refrigerated Truck,84.8,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0829,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-02-27,2026-03-05,-1.7,Air Freight,79.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0830,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-05-03,2026-05-10,1.2,Ocean Cargo Container,96.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0831,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-03-29,2027-03-29,15.1,Air Freight,98.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0832,Raw Whole Chicken,SUP008,AfriCocoa Co,Ghana,2026-01-25,2026-01-31,-1.7,Refrigerated Truck,97.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0833,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-01-16,2026-01-23,-0.8,Insulated Railcar,76.6,Medium,No Recall,Compliant,Pass,7,Low Risk
+PROD0834,Jasmine Rice 5kg,SUP007,LatAm Citrus Group,Brazil,2026-01-25,2028-01-25,28.0,Refrigerated Truck,86.3,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0835,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-01-26,2028-01-26,26.7,Insulated Railcar,87.9,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0836,Fresh Salmon Fillet,SUP002,EuroDairy Ltd,Netherlands,2026-01-04,2026-01-11,1.2,Air Freight,97.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0837,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-04-01,2026-04-06,1.6,Air Freight,78.4,Medium,No Recall,Compliant,Pass,5,Low Risk
+PROD0838,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-05-12,2026-05-18,-0.8,Air Freight,78.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0839,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-01-03,2026-04-03,2.7,Air Freight,87.7,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0840,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-03-30,2026-04-13,3.7,Refrigerated Truck,83.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0841,Dark Chocolate Bars,SUP010,Mediterranean Olive Co,Greece,2026-03-26,2027-03-26,14.0,Ocean Cargo Container,85.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0842,Dark Chocolate Bars,SUP001,Global Fresh Farms,USA,2026-05-07,2027-05-07,8.7,Air Freight,56.3,High,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0843,Extra Virgin Olive Oil,SUP007,LatAm Citrus Group,Brazil,2026-02-22,2027-02-22,15.1,Refrigerated Truck,76.8,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0844,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-05-30,2027-05-30,17.9,Air Freight,79.9,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0845,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-05-22,2026-06-12,5.9,Ocean Cargo Container,97.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0846,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-01-29,2026-02-19,7.3,Ocean Cargo Container,95.2,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0847,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-04-22,2026-04-27,0.9,Air Freight,94.9,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0848,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-03-23,2028-03-22,18.7,Refrigerated Truck,94.1,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0849,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-02-08,2026-02-13,2.5,Air Freight,96.3,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0850,Dark Chocolate Bars,SUP004,Pacific Seafoods,Japan,2026-01-21,2027-01-21,15.7,Air Freight,87.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0851,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-05-08,2026-05-13,2.3,Insulated Railcar,92.9,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0852,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-04-13,2026-07-12,5.2,Air Freight,80.5,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0853,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-02-25,2026-08-24,-19.7,Ocean Cargo Container,81.4,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0854,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-04-24,2026-05-01,-1.8,Ocean Cargo Container,85.7,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0855,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-05-08,2028-05-07,17.7,Air Freight,81.6,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0856,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-05-09,2026-05-16,1.1,Air Freight,77.5,Medium,Active,Non-Compliant,Fail,7,Low Risk
+PROD0857,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-02-20,2026-08-19,-19.0,Ocean Cargo Container,79.8,Medium,Active,Non-Compliant,Fail,180,Low Risk
+PROD0858,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-03-30,2026-06-28,4.0,Refrigerated Truck,86.8,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0859,Premium Avocados,SUP007,LatAm Citrus Group,Brazil,2026-02-28,2026-03-21,7.4,Insulated Railcar,93.1,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0860,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-02-18,2026-02-25,-0.3,Insulated Railcar,86.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0861,Extra Virgin Olive Oil,SUP003,Andes Agri Corp,Chile,2026-05-28,2027-05-28,22.4,Insulated Railcar,95.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0862,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-04-18,2027-04-18,22.6,Ocean Cargo Container,83.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0863,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-02-09,2026-02-23,2.7,Insulated Railcar,99.5,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0864,Jasmine Rice 5kg,SUP002,EuroDairy Ltd,Netherlands,2026-05-17,2028-05-16,19.9,Insulated Railcar,91.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0865,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-05-22,2026-06-12,8.0,Refrigerated Truck,79.7,Medium,Active,Non-Compliant,Fail,21,Medium Risk
+PROD0866,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-05-15,2026-11-11,-19.9,Air Freight,83.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0867,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-01-29,2028-01-29,26.1,Insulated Railcar,98.9,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0868,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-03-21,2026-04-11,7.4,Ocean Cargo Container,89.7,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0869,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-02-21,2027-02-21,19.6,Refrigerated Truck,68.9,Medium,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0870,Dark Chocolate Bars,SUP008,AfriCocoa Co,Ghana,2026-04-29,2027-04-29,13.7,Insulated Railcar,83.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0871,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-02-14,2026-05-15,5.1,Insulated Railcar,86.4,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0872,Premium Avocados,SUP010,Mediterranean Olive Co,Greece,2026-01-25,2026-02-15,6.2,Air Freight,81.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0873,Cheddar Cheese Blocks,SUP002,EuroDairy Ltd,Netherlands,2026-02-25,2026-05-26,5.8,Refrigerated Truck,99.9,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0874,Fresh Salmon Fillet,SUP009,Mekong Rice Exporters,Vietnam,2026-03-25,2026-04-01,-1.2,Refrigerated Truck,86.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0875,Dark Chocolate Bars,SUP007,LatAm Citrus Group,Brazil,2026-03-29,2027-03-29,14.4,Refrigerated Truck,81.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0876,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-04-29,2026-05-20,7.7,Air Freight,92.8,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0877,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-02-11,2027-02-11,8.3,Ocean Cargo Container,44.3,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0878,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-02-09,2026-02-23,3.1,Air Freight,86.1,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0879,Fresh Strawberries,SUP002,EuroDairy Ltd,Netherlands,2026-04-10,2026-04-15,2.0,Refrigerated Truck,94.3,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0880,Frozen Beef Patties,SUP006,Nordic Meat Packers,Denmark,2026-03-03,2026-08-30,-25.9,Refrigerated Truck,51.8,High,No Recall,Compliant,Pass,180,Low Risk
+PROD0881,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-02-12,2026-08-11,-19.9,Ocean Cargo Container,83.1,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0882,Raw Whole Chicken,SUP004,Pacific Seafoods,Japan,2026-05-19,2026-05-25,-1.1,Refrigerated Truck,83.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0883,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-01-04,2028-01-04,16.0,Ocean Cargo Container,91.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0884,Fresh Salmon Fillet,SUP004,Pacific Seafoods,Japan,2026-04-16,2026-04-23,1.9,Refrigerated Truck,92.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0885,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-03-06,2026-03-12,1.9,Insulated Railcar,91.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0886,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-02-14,2026-03-07,6.6,Insulated Railcar,76.7,Medium,Active,Non-Compliant,Fail,21,Medium Risk
+PROD0887,Frozen Beef Patties,SUP009,Mekong Rice Exporters,Vietnam,2026-05-31,2026-11-27,-25.9,Refrigerated Truck,50.8,Medium,No Recall,Compliant,Pass,180,Low Risk
+PROD0888,Organic Milk 1L,SUP003,Andes Agri Corp,Chile,2026-04-06,2026-04-20,2.1,Refrigerated Truck,81.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0889,Dark Chocolate Bars,SUP006,Nordic Meat Packers,Denmark,2026-02-04,2027-02-04,16.6,Insulated Railcar,91.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0890,Organic Milk 1L,SUP004,Pacific Seafoods,Japan,2026-03-26,2026-04-09,1.2,Air Freight,95.0,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0891,Frozen Beef Patties,SUP010,Mediterranean Olive Co,Greece,2026-04-08,2026-10-05,-19.5,Refrigerated Truck,96.7,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0892,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-02-06,2026-08-05,-21.3,Air Freight,80.9,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0893,Dark Chocolate Bars,SUP005,Aussie Grain Co,Australia,2026-02-12,2027-02-12,13.1,Air Freight,82.6,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0894,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-05-04,2026-10-31,-20.4,Air Freight,86.8,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0895,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-02-09,2026-02-15,-1.9,Insulated Railcar,85.7,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0896,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-05-18,2026-08-16,3.3,Insulated Railcar,82.6,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0897,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-05-04,2026-05-09,1.7,Air Freight,97.9,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0898,Fresh Strawberries,SUP006,Nordic Meat Packers,Denmark,2026-05-06,2026-05-11,1.5,Ocean Cargo Container,84.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0899,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-04-15,2026-04-21,-1.5,Air Freight,79.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0900,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-05-06,2027-05-06,15.6,Insulated Railcar,98.2,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0901,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-01-09,2026-07-08,-19.2,Refrigerated Truck,92.4,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0902,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-04-27,2026-07-26,3.2,Air Freight,75.3,Medium,Active,Non-Compliant,Fail,90,Low Risk
+PROD0903,Raw Whole Chicken,SUP002,EuroDairy Ltd,Netherlands,2026-05-13,2026-05-19,-1.3,Insulated Railcar,81.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0904,Fresh Strawberries,SUP007,LatAm Citrus Group,Brazil,2026-05-31,2026-06-05,2.7,Refrigerated Truck,77.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0905,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-04-12,2026-07-11,-1.5,Insulated Railcar,40.1,High,No Recall,Compliant,Pass,90,Low Risk
+PROD0906,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-04-21,2028-04-20,25.6,Air Freight,87.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0907,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-05-26,2026-06-02,-1.8,Air Freight,95.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0908,Jasmine Rice 5kg,SUP008,AfriCocoa Co,Ghana,2026-01-28,2028-01-28,19.4,Insulated Railcar,78.1,Medium,Active,Non-Compliant,Fail,730,High Risk
+PROD0909,Frozen Beef Patties,SUP008,AfriCocoa Co,Ghana,2026-05-05,2026-11-01,-21.8,Refrigerated Truck,91.6,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0910,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-02-24,2026-03-10,-1.2,Ocean Cargo Container,72.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0911,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-03-28,2026-04-03,2.0,Air Freight,98.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0912,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-01-15,2028-01-15,27.1,Refrigerated Truck,86.4,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0913,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-02-01,2026-02-22,8.5,Air Freight,84.2,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0914,Dark Chocolate Bars,SUP009,Mekong Rice Exporters,Vietnam,2026-04-16,2027-04-16,9.9,Ocean Cargo Container,40.6,Medium,No Recall,Compliant,Pass,365,High Risk
+PROD0915,Extra Virgin Olive Oil,SUP008,AfriCocoa Co,Ghana,2026-03-01,2027-03-01,21.1,Refrigerated Truck,83.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0916,Dark Chocolate Bars,SUP002,EuroDairy Ltd,Netherlands,2026-04-09,2027-04-09,12.9,Refrigerated Truck,78.2,Medium,No Recall,Non-Compliant,Fail,365,High Risk
+PROD0917,Fresh Strawberries,SUP008,AfriCocoa Co,Ghana,2026-02-13,2026-02-18,1.7,Air Freight,81.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0918,Fresh Salmon Fillet,SUP002,EuroDairy Ltd,Netherlands,2026-04-22,2026-04-29,1.7,Ocean Cargo Container,97.6,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0919,Frozen Beef Patties,SUP005,Aussie Grain Co,Australia,2026-05-02,2026-10-29,-19.3,Insulated Railcar,77.3,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0920,Raw Whole Chicken,SUP010,Mediterranean Olive Co,Greece,2026-01-17,2026-01-23,0.9,Insulated Railcar,91.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0921,Jasmine Rice 5kg,SUP004,Pacific Seafoods,Japan,2026-02-27,2028-02-27,16.7,Ocean Cargo Container,93.5,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0922,Fresh Salmon Fillet,SUP010,Mediterranean Olive Co,Greece,2026-04-05,2026-04-12,-0.5,Refrigerated Truck,82.8,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0923,Frozen Beef Patties,SUP007,LatAm Citrus Group,Brazil,2026-04-19,2026-10-16,-19.3,Air Freight,88.0,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0924,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-04-12,2026-10-09,-13.6,Ocean Cargo Container,45.1,Medium,No Recall,Compliant,Pass,180,Low Risk
+PROD0925,Dark Chocolate Bars,SUP003,Andes Agri Corp,Chile,2026-03-14,2027-03-14,16.8,Refrigerated Truck,90.0,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0926,Fresh Salmon Fillet,SUP005,Aussie Grain Co,Australia,2026-05-27,2026-06-03,0.0,Insulated Railcar,76.5,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0927,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-01-14,2026-07-13,-18.6,Insulated Railcar,82.5,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0928,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-05-21,2026-06-11,7.4,Ocean Cargo Container,93.9,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0929,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-03-14,2026-03-19,2.6,Insulated Railcar,77.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0930,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-03-19,2026-03-25,-1.4,Insulated Railcar,82.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0931,Frozen Beef Patties,SUP004,Pacific Seafoods,Japan,2026-01-03,2026-07-02,-21.6,Air Freight,84.4,Low,No Recall,Non-Compliant,Pass,180,Low Risk
+PROD0932,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-01-25,2026-02-15,9.7,Refrigerated Truck,99.5,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0933,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-02-08,2026-02-14,-1.9,Air Freight,84.9,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0934,Raw Whole Chicken,SUP003,Andes Agri Corp,Chile,2026-04-07,2026-04-13,0.7,Refrigerated Truck,94.4,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0935,Jasmine Rice 5kg,SUP005,Aussie Grain Co,Australia,2026-04-24,2028-04-23,16.2,Insulated Railcar,91.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0936,Frozen Beef Patties,SUP001,Global Fresh Farms,USA,2026-05-31,2026-11-27,-20.9,Refrigerated Truck,94.9,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0937,Dark Chocolate Bars,SUP007,LatAm Citrus Group,Brazil,2026-03-18,2027-03-18,12.4,Air Freight,85.1,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0938,Jasmine Rice 5kg,SUP009,Mekong Rice Exporters,Vietnam,2026-05-18,2028-05-17,16.0,Refrigerated Truck,93.8,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0939,Fresh Salmon Fillet,SUP003,Andes Agri Corp,Chile,2026-02-16,2026-02-23,4.8,Ocean Cargo Container,44.3,High,No Recall,Compliant,Pass,7,Medium Risk
+PROD0940,Premium Avocados,SUP002,EuroDairy Ltd,Netherlands,2026-05-24,2026-06-14,5.4,Refrigerated Truck,87.7,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0941,Fresh Strawberries,SUP003,Andes Agri Corp,Chile,2026-04-19,2026-04-24,1.1,Refrigerated Truck,98.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0942,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-04-24,2026-07-23,3.6,Ocean Cargo Container,90.2,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0943,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-03-02,2026-03-09,3.6,Air Freight,73.5,Medium,Active,Non-Compliant,Fail,7,Low Risk
+PROD0944,Raw Whole Chicken,SUP007,LatAm Citrus Group,Brazil,2026-01-20,2026-01-26,0.6,Air Freight,85.0,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0945,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-02-06,2026-05-07,5.7,Air Freight,92.9,Low,No Recall,Compliant,Pass,90,Medium Risk
+PROD0946,Fresh Strawberries,SUP010,Mediterranean Olive Co,Greece,2026-02-11,2026-02-16,3.0,Insulated Railcar,84.5,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0947,Frozen Beef Patties,SUP002,EuroDairy Ltd,Netherlands,2026-03-11,2026-09-07,-19.8,Refrigerated Truck,83.2,Low,No Recall,Compliant,Pass,180,Low Risk
+PROD0948,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-02-07,2027-02-07,15.1,Insulated Railcar,99.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0949,Fresh Salmon Fillet,SUP002,EuroDairy Ltd,Netherlands,2026-02-14,2026-02-21,0.4,Insulated Railcar,77.4,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0950,Cheddar Cheese Blocks,SUP009,Mekong Rice Exporters,Vietnam,2026-03-11,2026-06-09,2.9,Insulated Railcar,79.5,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0951,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-01-03,2026-01-24,8.3,Air Freight,84.5,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0952,Organic Milk 1L,SUP006,Nordic Meat Packers,Denmark,2026-03-05,2026-03-19,2.4,Insulated Railcar,99.7,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0953,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-03-12,2026-03-17,2.3,Air Freight,82.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0954,Cheddar Cheese Blocks,SUP007,LatAm Citrus Group,Brazil,2026-03-22,2026-06-20,2.4,Air Freight,98.6,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0955,Organic Milk 1L,SUP002,EuroDairy Ltd,Netherlands,2026-03-15,2026-03-29,3.6,Insulated Railcar,91.9,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0956,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-05-08,2026-05-29,9.4,Refrigerated Truck,85.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0957,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-05-17,2026-05-31,3.2,Refrigerated Truck,90.2,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0958,Fresh Strawberries,SUP004,Pacific Seafoods,Japan,2026-02-14,2026-02-19,1.8,Refrigerated Truck,85.6,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0959,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-03-28,2027-03-28,20.4,Refrigerated Truck,82.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0960,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-01-01,2026-04-01,3.1,Ocean Cargo Container,98.2,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0961,Fresh Strawberries,SUP001,Global Fresh Farms,USA,2026-04-29,2026-05-04,0.6,Refrigerated Truck,90.4,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0962,Extra Virgin Olive Oil,SUP002,EuroDairy Ltd,Netherlands,2026-01-02,2027-01-02,19.0,Refrigerated Truck,77.5,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0963,Fresh Strawberries,SUP009,Mekong Rice Exporters,Vietnam,2026-02-09,2026-02-14,0.5,Ocean Cargo Container,80.7,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0964,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-04-20,2026-07-19,3.3,Insulated Railcar,91.4,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0965,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-04-22,2026-05-13,14.5,Air Freight,43.9,Medium,No Recall,Compliant,Pass,21,High Risk
+PROD0966,Jasmine Rice 5kg,SUP006,Nordic Meat Packers,Denmark,2026-01-09,2028-01-09,22.2,Ocean Cargo Container,78.0,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0967,Premium Avocados,SUP006,Nordic Meat Packers,Denmark,2026-04-13,2026-05-04,9.2,Insulated Railcar,78.3,Medium,No Recall,Compliant,Pass,21,High Risk
+PROD0968,Extra Virgin Olive Oil,SUP009,Mekong Rice Exporters,Vietnam,2026-01-04,2027-01-04,21.8,Ocean Cargo Container,85.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0969,Organic Milk 1L,SUP007,LatAm Citrus Group,Brazil,2026-05-03,2026-05-17,3.3,Air Freight,90.4,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0970,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-03-13,2026-04-03,10.0,Air Freight,91.7,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0971,Dark Chocolate Bars,SUP002,EuroDairy Ltd,Netherlands,2026-05-09,2027-05-09,17.1,Air Freight,80.7,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0972,Organic Milk 1L,SUP005,Aussie Grain Co,Australia,2026-02-19,2026-03-05,2.8,Refrigerated Truck,96.6,Low,No Recall,Compliant,Pass,14,Low Risk
+PROD0973,Fresh Strawberries,SUP005,Aussie Grain Co,Australia,2026-03-01,2026-03-06,0.7,Insulated Railcar,91.1,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0974,Cheddar Cheese Blocks,SUP006,Nordic Meat Packers,Denmark,2026-03-13,2026-06-11,3.2,Refrigerated Truck,79.5,Medium,No Recall,Compliant,Pass,90,Low Risk
+PROD0975,Extra Virgin Olive Oil,SUP004,Pacific Seafoods,Japan,2026-03-15,2027-03-15,16.0,Air Freight,81.3,Low,No Recall,Compliant,Pass,365,High Risk
+PROD0976,Extra Virgin Olive Oil,SUP005,Aussie Grain Co,Australia,2026-01-29,2027-01-29,12.7,Air Freight,51.6,Medium,Active,Non-Compliant,Fail,365,High Risk
+PROD0977,Cheddar Cheese Blocks,SUP004,Pacific Seafoods,Japan,2026-05-30,2026-08-28,2.7,Refrigerated Truck,76.0,Medium,No Recall,Compliant,Pass,90,Low Risk
+PROD0978,Fresh Salmon Fillet,SUP002,EuroDairy Ltd,Netherlands,2026-05-20,2026-05-27,-0.1,Air Freight,88.3,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0979,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-04-18,2026-05-09,9.4,Ocean Cargo Container,97.4,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0980,Fresh Salmon Fillet,SUP007,LatAm Citrus Group,Brazil,2026-01-18,2026-01-25,1.8,Refrigerated Truck,79.2,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0981,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-01-12,2026-02-02,9.9,Air Freight,93.5,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0982,Fresh Strawberries,SUP009,Mekong Rice Exporters,Vietnam,2026-01-20,2026-01-25,1.5,Insulated Railcar,85.0,Low,No Recall,Compliant,Pass,5,Low Risk
+PROD0983,Premium Avocados,SUP001,Global Fresh Farms,USA,2026-02-10,2026-03-03,5.0,Insulated Railcar,87.6,Low,No Recall,Compliant,Pass,21,Medium Risk
+PROD0984,Cheddar Cheese Blocks,SUP005,Aussie Grain Co,Australia,2026-02-26,2026-05-27,2.6,Air Freight,76.1,Medium,Active,Non-Compliant,Fail,90,Low Risk
+PROD0985,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-02-04,2026-02-25,8.2,Air Freight,99.7,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0986,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-03-30,2026-04-06,-0.7,Ocean Cargo Container,93.1,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0987,Raw Whole Chicken,SUP005,Aussie Grain Co,Australia,2026-03-25,2026-03-31,-2.0,Ocean Cargo Container,80.5,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0988,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-01-05,2026-01-26,8.9,Refrigerated Truck,93.1,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0989,Cheddar Cheese Blocks,SUP010,Mediterranean Olive Co,Greece,2026-05-22,2026-08-20,3.6,Air Freight,89.5,Low,No Recall,Compliant,Pass,90,Low Risk
+PROD0990,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-04-25,2028-04-24,20.5,Insulated Railcar,77.3,Medium,Active,Non-Compliant,Fail,730,High Risk
+PROD0991,Premium Avocados,SUP004,Pacific Seafoods,Japan,2026-05-26,2026-06-16,8.2,Refrigerated Truck,82.8,Low,No Recall,Compliant,Pass,21,High Risk
+PROD0992,Jasmine Rice 5kg,SUP010,Mediterranean Olive Co,Greece,2026-02-18,2028-02-18,18.7,Insulated Railcar,77.5,Medium,No Recall,Compliant,Pass,730,High Risk
+PROD0993,Jasmine Rice 5kg,SUP007,LatAm Citrus Group,Brazil,2026-01-06,2028-01-06,13.5,Refrigerated Truck,44.6,High,Active,Non-Compliant,Fail,730,High Risk
+PROD0994,Raw Whole Chicken,SUP001,Global Fresh Farms,USA,2026-01-03,2026-01-09,0.9,Ocean Cargo Container,96.3,Low,No Recall,Compliant,Pass,6,Low Risk
+PROD0995,Premium Avocados,SUP008,AfriCocoa Co,Ghana,2026-05-25,2026-06-15,6.5,Insulated Railcar,78.9,Medium,No Recall,Non-Compliant,Fail,21,Medium Risk
+PROD0996,Fresh Salmon Fillet,SUP001,Global Fresh Farms,USA,2026-01-12,2026-01-19,0.0,Insulated Railcar,78.5,Medium,No Recall,Compliant,Pass,7,Low Risk
+PROD0997,Jasmine Rice 5kg,SUP003,Andes Agri Corp,Chile,2026-04-01,2028-03-31,28.2,Insulated Railcar,92.2,Low,No Recall,Compliant,Pass,730,High Risk
+PROD0998,Fresh Salmon Fillet,SUP008,AfriCocoa Co,Ghana,2026-02-13,2026-02-20,1.8,Ocean Cargo Container,83.9,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD0999,Fresh Salmon Fillet,SUP006,Nordic Meat Packers,Denmark,2026-01-22,2026-01-29,-1.3,Ocean Cargo Container,90.0,Low,No Recall,Compliant,Pass,7,Low Risk
+PROD1000,Premium Avocados,SUP005,Aussie Grain Co,Australia,2026-03-15,2026-04-05,9.6,Ocean Cargo Container,98.3,Low,No Recall,Compliant,Pass,21,High Risk
